@@ -7108,6 +7108,16 @@
    "title": "Global GTM Talent Lead",
    "url": "https://jobs.ashbyhq.com/elevenlabs/ec07a96a-35c1-491e-8184-4c19c999a120"
   },
+  "ashby:elevenlabs:ec95ed66-4bf5-4821-bc69-96e0b1b54c16": {
+   "at": "2026-11-28T17:36:57+00:00",
+   "company": "ElevenLabs",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "B2B Marketing - France",
+   "url": "https://jobs.ashbyhq.com/ElevenLabs/ec95ed66-4bf5-4821-bc69-96e0b1b54c16"
+  },
   "ashby:elevenlabs:ed5d50eb-e41a-48e4-bea0-3686176f0461": {
    "at": "2026-09-30T06:59:10+00:00",
    "company": "ElevenLabs",
@@ -83346,6 +83356,17 @@
    "title": "Senior Software Engineer - Control Plane (Hosted Foundations / Applications) ",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8274400&gh_jid=8274400"
   },
+  "greenhouse:elastic:8274523": {
+   "at": "2026-11-28T17:36:57+00:00",
+   "company": "Elastic",
+   "reasons": [
+    "link not on a known ATS or company domain: https://jobs.elastic.co/jobs?gh_jid=8274523&gh_jid=8274523",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Software Engineer - Serverless - Platform Control Plane",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8274523&gh_jid=8274523"
+  },
   "greenhouse:elastic:8274546": {
    "at": "2026-11-24T02:16:41+00:00",
    "company": "Elastic",
@@ -86051,6 +86072,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Growth Marketing Manager (Paid Media) - Self Service Cloud",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8416659&gh_jid=8416659"
+  },
+  "greenhouse:elastic:8422866": {
+   "at": "2026-11-28T17:36:56+00:00",
+   "company": "Elastic",
+   "reasons": [
+    "link not on a known ATS or company domain: https://jobs.elastic.co/jobs?gh_jid=8422866&gh_jid=8422866",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Software Developer - Serverless - Platform Control Plane",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8422866&gh_jid=8422866"
   },
   "greenhouse:figma:5364702004": {
    "at": "2026-11-02T21:45:12+00:00",
@@ -112815,6 +112847,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Software Engineer (Java & System design)",
    "url": "https://www.okta.com/company/careers/opportunity/8411579?gh_jid=8411579"
+  },
+  "greenhouse:okta:8411945": {
+   "at": "2026-11-28T17:36:57+00:00",
+   "company": "Okta",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Director, Finance, Legal & People Business Systems",
+   "url": "https://www.okta.com/company/careers/opportunity/8411945?gh_jid=8411945"
   },
   "greenhouse:okta:8415766": {
    "at": "2026-11-25T08:44:15+00:00",
