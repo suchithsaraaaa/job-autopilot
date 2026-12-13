@@ -3102,6 +3102,26 @@
    "title": "Data Partnerships Coordinator (1-year contract)",
    "url": "https://jobs.ashbyhq.com/cohere/6d2d5e2e-46bd-4da5-9e03-573578424976"
   },
+  "ashby:cohere:6e49d40c-c789-40cf-9032-9a9db986feeb": {
+   "at": "2026-12-13T05:59:23+00:00",
+   "company": "Cohere",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+   "url": "https://jobs.ashbyhq.com/cohere/6e49d40c-c789-40cf-9032-9a9db986feeb"
+  },
+  "ashby:cohere:6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2": {
+   "at": "2026-12-13T05:59:23+00:00",
+   "company": "Cohere",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Account Executive - Public Sector (Federal Civilian)",
+   "url": "https://jobs.ashbyhq.com/cohere/6f4d4ffc-e72e-4bb6-beb9-ce8f20d1e3b2"
+  },
   "ashby:cohere:6feace09-9785-4f66-92e7-a310dd513cb0": {
    "at": "2026-11-30T13:52:47+00:00",
    "company": "Cohere",
@@ -3871,6 +3891,16 @@
    "status": "rejected",
    "title": "Staff Software Engineer, Data Infrastructure",
    "url": "https://jobs.ashbyhq.com/cohere/c4192057-43fa-45c9-a40e-6f29131bf11d"
+  },
+  "ashby:cohere:c6629143-1348-434e-9fb1-0c20b45f88e5": {
+   "at": "2026-12-13T05:59:23+00:00",
+   "company": "Cohere",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Directeur(trice) de comptes principal(e) \u2013 Secteur public (Montr\u00e9al et Est du Canada) / Senior Account Executive - Public Sector (Montreal & Eastern Canada)",
+   "url": "https://jobs.ashbyhq.com/cohere/c6629143-1348-434e-9fb1-0c20b45f88e5"
   },
   "ashby:cohere:c80f0fe9-3fc4-49fe-9f26-a7115350b1fc": {
    "at": "2026-09-29T15:41:33+00:00",
@@ -54176,6 +54206,16 @@
    "title": "Territory Account Executive",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8384276?gh_jid=8384276"
   },
+  "greenhouse:cloudflare:8384330": {
+   "at": "2026-12-13T05:59:23+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Technical Program Manager, Data Center Spares and RMA",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8384330?gh_jid=8384330"
+  },
   "greenhouse:cloudflare:8384364": {
    "at": "2026-11-19T20:44:31+00:00",
    "company": "Cloudflare",
@@ -61131,6 +61171,17 @@
    "title": "Network Engineer",
    "url": "https://www.coinbase.com/careers/positions/8474238?gh_jid=8474238"
   },
+  "greenhouse:coinbase:8477646": {
+   "at": "2026-12-13T05:59:23+00:00",
+   "company": "Coinbase",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Technical Program Manager, Onboarding, Growth & Yield",
+   "url": "https://www.coinbase.com/careers/positions/8477646?gh_jid=8477646"
+  },
   "greenhouse:coinbase:8477722": {
    "at": "2026-12-11T23:40:05+00:00",
    "company": "Coinbase",
@@ -61141,6 +61192,17 @@
    "status": "blocked-legitimacy",
    "title": "Specialist, Custody Product Operations",
    "url": "https://www.coinbase.com/careers/positions/8477722?gh_jid=8477722"
+  },
+  "greenhouse:coinbase:8480111": {
+   "at": "2026-12-13T05:59:23+00:00",
+   "company": "Coinbase",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Technical Program Manager, CDP & Coinbase for Agents",
+   "url": "https://www.coinbase.com/careers/positions/8480111?gh_jid=8480111"
   },
   "greenhouse:databricks:4513122002": {
    "at": "2026-09-29T15:41:23+00:00",
@@ -150104,6 +150166,36 @@
    "status": "blocked-legitimacy",
    "title": "Software Engineer (L3)",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8470849"
+  },
+  "greenhouse:twilio:8476922": {
+   "at": "2026-12-13T05:59:23+00:00",
+   "company": "Twilio",
+   "reasons": [
+    "scam-style wording: 'gift cards'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Machine Learning Engineer L2",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476922"
+  },
+  "greenhouse:twilio:8476924": {
+   "at": "2026-12-13T05:59:23+00:00",
+   "company": "Twilio",
+   "reasons": [
+    "scam-style wording: 'gift cards'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Software Engineer (L2)",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476924"
+  },
+  "greenhouse:twilio:8476926": {
+   "at": "2026-12-13T05:59:23+00:00",
+   "company": "Twilio",
+   "reasons": [
+    "scam-style wording: 'gift cards'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Machine Learning Engineer L3",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8476926"
   },
   "lever:cred:09022710-e79a-4cf0-8060-df0e1cd64263": {
    "at": "2026-09-29T15:41:20+00:00",
