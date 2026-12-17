@@ -290,6 +290,16 @@
    "title": "Senior Cloud Security Engineer",
    "url": "https://jobs.ashbyhq.com/anyscale/cdc7becf-6d38-4e1d-8ff8-ba4f84d5accc"
   },
+  "ashby:anyscale:ce6068fb-f01c-49c4-8681-dab403babd9c": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anyscale",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Product Marketing Manager",
+   "url": "https://jobs.ashbyhq.com/anyscale/ce6068fb-f01c-49c4-8681-dab403babd9c"
+  },
   "ashby:anyscale:ce67f093-1415-439e-9bff-cb64024a5323": {
    "at": "2026-12-04T22:33:46+00:00",
    "company": "Anyscale",
@@ -2811,6 +2821,16 @@
    "status": "rejected",
    "title": "Software Engineer, Agents & Automations",
    "url": "https://jobs.ashbyhq.com/cohere/4a3c3eb2-ae2e-4a86-a677-7bdecbc7d76e"
+  },
+  "ashby:cohere:4c4ca464-3613-4d3d-96e1-980dc4f6e6c8": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Cohere",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Forward Deployed Engineer - Product Infra",
+   "url": "https://jobs.ashbyhq.com/cohere/4c4ca464-3613-4d3d-96e1-980dc4f6e6c8"
   },
   "ashby:cohere:4e3694ee-d051-497f-bb3b-8cff3d7f578f": {
    "at": "2026-10-23T21:28:50+00:00",
@@ -8604,6 +8624,16 @@
    "title": "Enterprise Account Executive (Philadelphia)",
    "url": "https://jobs.ashbyhq.com/langchain/6f31aa85-23ce-4c6a-a395-363b7a659de1"
   },
+  "ashby:langchain:6f32998b-111c-447b-b593-2b64c7de245d": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "LangChain",
+   "reasons": [
+    "title excluded (seniority/other field)"
+   ],
+   "status": "rejected",
+   "title": "Senior Backend Engineer, Enterprise Readiness & Identity",
+   "url": "https://jobs.ashbyhq.com/langchain/6f32998b-111c-447b-b593-2b64c7de245d"
+  },
   "ashby:langchain:6f50988c-8e95-4a68-aeea-a94872651ff7": {
    "at": "2026-09-30T06:59:08+00:00",
    "company": "LangChain",
@@ -9863,6 +9893,16 @@
    "status": "rejected",
    "title": "Solutions Architect",
    "url": "https://jobs.ashbyhq.com/modal/2f5d046a-bd5f-44bb-a606-98bf13577c69"
+  },
+  "ashby:modal:31781946-f257-4256-a557-c6f12a72c281": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Modal",
+   "reasons": [
+    "location: New York"
+   ],
+   "status": "rejected",
+   "title": "GTM Associate",
+   "url": "https://jobs.ashbyhq.com/modal/31781946-f257-4256-a557-c6f12a72c281"
   },
   "ashby:modal:33d8409e-0dbf-47bd-8c38-eb704932a02c": {
    "at": "2026-12-08T04:27:13+00:00",
@@ -12805,6 +12845,16 @@
    "status": "rejected",
    "title": "Solutions Consultant, Commercial, Spain",
    "url": "https://jobs.ashbyhq.com/notion/fa089457-a22c-406f-9bc2-223656b87026"
+  },
+  "ashby:notion:fa8774a1-cf25-4837-913f-a295d1aa93da": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Notion",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Internal Communications Lead, EPD",
+   "url": "https://jobs.ashbyhq.com/notion/fa8774a1-cf25-4837-913f-a295d1aa93da"
   },
   "ashby:notion:fb3cd30c-0557-40ec-a47d-e0118663d346": {
    "at": "2026-09-29T15:41:33+00:00",
@@ -17190,6 +17240,16 @@
    "title": "Software Engineer, Habitat (Online Data)",
    "url": "https://jobs.ashbyhq.com/openai/460b4295-3803-4dda-983d-3b0fea0b0fc4"
   },
+  "ashby:openai:46703db4-6023-4ac6-93a8-22dc95009945": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "location: London, UK"
+   ],
+   "status": "rejected",
+   "title": "Software Engineer, Integrity Foundations - London",
+   "url": "https://jobs.ashbyhq.com/openai/46703db4-6023-4ac6-93a8-22dc95009945"
+  },
   "ashby:openai:467cbfac-3e7d-4cc6-a131-2b26617afa02": {
    "at": "2026-09-29T15:41:32+00:00",
    "company": "OpenAI",
@@ -19640,6 +19700,16 @@
    "title": "Industrial Compute",
    "url": "https://jobs.ashbyhq.com/openai/6d7ece77-bf25-4f5e-9a84-c5ce26e18c37"
   },
+  "ashby:openai:6d8203cd-f7eb-41cb-bd40-b91148e29d56": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Investigations Manager, Misalignment",
+   "url": "https://jobs.ashbyhq.com/openai/6d8203cd-f7eb-41cb-bd40-b91148e29d56"
+  },
   "ashby:openai:6d8b5a16-633c-42ea-8253-f1ca57b632a6": {
    "at": "2026-09-29T15:41:32+00:00",
    "company": "OpenAI",
@@ -20207,6 +20277,16 @@
    "status": "rejected",
    "title": "AI Support Engineer, Biosciences - San Francisco",
    "url": "https://jobs.ashbyhq.com/openai/759dd316-cbe9-4e73-af57-808502568b29"
+  },
+  "ashby:openai:760746bd-8d4c-4972-9b59-4beefae05c8c": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Head of Design, Enterprise Verticals",
+   "url": "https://jobs.ashbyhq.com/openai/760746bd-8d4c-4972-9b59-4beefae05c8c"
   },
   "ashby:openai:76084eee-9186-4897-ae12-3445307e61be": {
    "at": "2026-10-09T18:24:06+00:00",
@@ -28776,6 +28856,16 @@
    "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
    "url": "https://jobs.ashbyhq.com/Perplexity/1056951e-8a42-4330-b72c-90162b3cd1c9"
   },
+  "ashby:perplexity:107abf86-a005-4dc5-adb0-6ee421098944": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Perplexity",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Strategic Finance Lead - Sales",
+   "url": "https://jobs.ashbyhq.com/Perplexity/107abf86-a005-4dc5-adb0-6ee421098944"
+  },
   "ashby:perplexity:10a51134-6741-40ec-8cca-a8ac1534673b": {
    "at": "2026-11-15T06:43:18+00:00",
    "company": "Perplexity",
@@ -31686,6 +31776,16 @@
    "title": "Customer Activation Manager, Public Sector",
    "url": "https://jobs.ashbyhq.com/ramp/574f46a4-42b2-46be-ba5c-de07c5e173c5"
   },
+  "ashby:ramp:59d37975-3e84-4d55-adb7-11dccf97ad88": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Ramp",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Sales Development Representative | New Grad",
+   "url": "https://jobs.ashbyhq.com/ramp/59d37975-3e84-4d55-adb7-11dccf97ad88"
+  },
   "ashby:ramp:5cc4e600-1b28-4083-8a70-90f790112f89": {
    "at": "2026-09-29T15:41:34+00:00",
    "company": "Ramp",
@@ -32665,6 +32765,16 @@
    "status": "rejected",
    "title": "Customer Activation Manager | Stack Accounting",
    "url": "https://jobs.ashbyhq.com/ramp/aa0c645d-7aa0-40b0-bdfa-9b3fb19da404"
+  },
+  "ashby:ramp:aa2184ef-ddfd-42f4-bba3-a587161aa474": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Ramp",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Business Systems Analyst, Post-Sales",
+   "url": "https://jobs.ashbyhq.com/ramp/aa2184ef-ddfd-42f4-bba3-a587161aa474"
   },
   "ashby:ramp:aa433e44-f095-484b-a46a-a330583d84b0": {
    "at": "2026-09-29T15:41:34+00:00",
@@ -45912,6 +46022,16 @@
    "title": "Staff+ Software Engineer, Consumer",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477652008"
   },
+  "greenhouse:anthropic:5477723008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Geopolitics Analyst, Policy",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5477723008"
+  },
   "greenhouse:anthropic:5477746008": {
    "at": "2026-11-10T03:37:35+00:00",
    "company": "Anthropic",
@@ -47092,6 +47212,16 @@
    "title": "Commercial Counsel, Procurement",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499848008"
   },
+  "greenhouse:anthropic:5499863008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Policy Development, Technical AI Governance",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5499863008"
+  },
   "greenhouse:anthropic:5499871008": {
    "at": "2026-12-05T07:57:05+00:00",
    "company": "Anthropic",
@@ -47832,6 +47962,16 @@
    "title": "Research Engineer / Scientist,  Pretraining Alignment",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506000008"
   },
+  "greenhouse:anthropic:5506181008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Corporate Finance & Strategy, Applied Research",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506181008"
+  },
   "greenhouse:anthropic:5506255008": {
    "at": "2026-12-11T05:56:18+00:00",
    "company": "Anthropic",
@@ -47891,6 +48031,16 @@
    "status": "rejected",
    "title": "GTM Strategy & Ops, Frontier - Market Intelligence",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506708008"
+  },
+  "greenhouse:anthropic:5506765008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Product Finance, Enterprise  & Verticals",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5506765008"
   },
   "greenhouse:anthropic:5506813008": {
    "at": "2026-12-09T21:13:52+00:00",
@@ -48172,6 +48322,16 @@
    "title": "EHS Lead: LifeScience R&D Labs",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5508906008"
   },
+  "greenhouse:anthropic:5509049008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Finance & Strategy Compute, Non-Accelerator",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509049008"
+  },
   "greenhouse:anthropic:5509053008": {
    "at": "2026-12-15T12:03:03+00:00",
    "company": "Anthropic",
@@ -48231,6 +48391,16 @@
    "status": "rejected",
    "title": "Head of Partnerships - Southern Europe, Middle East & Africa",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509593008"
+  },
+  "greenhouse:anthropic:5509597008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Product Policy Manager, Customer Engagement",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5509597008"
   },
   "greenhouse:anthropic:5509643008": {
    "at": "2026-12-14T14:21:27+00:00",
@@ -48332,6 +48502,16 @@
    "title": "Staff+ Software Engineer, Developer Experience",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5510980008"
   },
+  "greenhouse:anthropic:5511457008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Global Head of Design, Engineering, and Construction ",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511457008"
+  },
   "greenhouse:anthropic:5511483008": {
    "at": "2026-12-16T05:59:28+00:00",
    "company": "Anthropic",
@@ -48372,6 +48552,16 @@
    "title": "Policy Development, Safety Practices & Standards",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511630008"
   },
+  "greenhouse:anthropic:5511966008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Corporate Counsel, Global Entity Management",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5511966008"
+  },
   "greenhouse:anthropic:5512137008": {
    "at": "2026-12-16T05:59:28+00:00",
    "company": "Anthropic",
@@ -48382,6 +48572,16 @@
    "title": "SOX and Internal Audit Lead, IT",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512137008"
   },
+  "greenhouse:anthropic:5512232008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Corporate Finance & Strategy, Equity FP&A",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512232008"
+  },
   "greenhouse:anthropic:5512234008": {
    "at": "2026-12-16T17:21:03+00:00",
    "company": "Anthropic",
@@ -48391,6 +48591,26 @@
    "status": "rejected",
    "title": "SOX and Internal Audit, Order-to-Cash",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512234008"
+  },
+  "greenhouse:anthropic:5512426008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "location: San Francisco, CA | New York City, NY"
+   ],
+   "status": "rejected",
+   "title": "Research Scientist, Life Sciences (Infectious Disease)",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5512426008"
+  },
+  "greenhouse:anthropic:5513054008": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "SOX and Internal Audit, Corporate Accounting",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5513054008"
   },
   "greenhouse:cloudflare:5390243": {
    "at": "2026-09-29T15:41:25+00:00",
@@ -56542,6 +56762,16 @@
    "title": "Account Executive, Commercial",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8420352?gh_jid=8420352"
   },
+  "greenhouse:cloudflare:8421243": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Named Account Executive",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8421243?gh_jid=8421243"
+  },
   "greenhouse:cloudflare:8430128": {
    "at": "2026-12-01T05:51:08+00:00",
    "company": "Cloudflare",
@@ -57122,6 +57352,16 @@
    "title": "Senior Partner Marketing Manager",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8474105?gh_jid=8474105"
   },
+  "greenhouse:cloudflare:8474725": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Engineering Director, Deploy at Scale",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8474725?gh_jid=8474725"
+  },
   "greenhouse:cloudflare:8476086": {
    "at": "2026-12-12T14:53:09+00:00",
    "company": "Cloudflare",
@@ -57261,6 +57501,26 @@
    "status": "rejected",
    "title": "Senior Systems Engineer - Revenue Engineering",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8495232?gh_jid=8495232"
+  },
+  "greenhouse:cloudflare:8495498": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Customer Engineer SLED (Chicago or St Louis) ",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8495498?gh_jid=8495498"
+  },
+  "greenhouse:cloudflare:8496263": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Majors Account Executive - San Francisco/Bay Area (Frontier AI)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8496263?gh_jid=8496263"
   },
   "greenhouse:coinbase:6784618": {
    "at": "2026-09-29T15:41:30+00:00",
@@ -60572,6 +60832,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Staff, Compliance Technology",
    "url": "https://www.coinbase.com/careers/positions/8314298?gh_jid=8314298"
+  },
+  "greenhouse:coinbase:8314303": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Coinbase",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Staff Software Engineer, Native Mobile (iOS/Android)",
+   "url": "https://www.coinbase.com/careers/positions/8314303?gh_jid=8314303"
   },
   "greenhouse:coinbase:8318555": {
    "at": "2026-10-23T21:28:50+00:00",
@@ -78195,6 +78466,17 @@
    "title": "Sr. Forward Deployed Engineer (Financial Services)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979820002"
   },
+  "greenhouse:databricks:8979821002": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8979821002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Forward Deployed Engineer (Financial Services)",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8979821002"
+  },
   "greenhouse:databricks:8979905002": {
    "at": "2026-12-11T23:40:05+00:00",
    "company": "Databricks",
@@ -78238,6 +78520,17 @@
    "status": "blocked-legitimacy",
    "title": "Director, Field Engineering \u2013 CustomerLake (AMER)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002"
+  },
+  "greenhouse:databricks:8980040002": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Staff Business System Analyst, FP&A",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002"
   },
   "greenhouse:databricks:8980150002": {
    "at": "2026-12-15T12:03:03+00:00",
@@ -78315,6 +78608,17 @@
    "status": "blocked-legitimacy",
    "title": "Forward Deployed Engineer",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8984921002"
+  },
+  "greenhouse:databricks:8987604002": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8987604002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Technical Insider Risk Investigator",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8987604002"
   },
   "greenhouse:databricks:8988323002": {
    "at": "2026-12-16T17:21:03+00:00",
@@ -96642,6 +96946,17 @@
    "title": "Senior Full Stack Engineer - Observability",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8446448&gh_jid=8446448"
   },
+  "greenhouse:elastic:8447534": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Elastic",
+   "reasons": [
+    "link not on a known ATS or company domain: https://jobs.elastic.co/jobs?gh_jid=8447534&gh_jid=8447534",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Data Engineer, Marketing Intelligence",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8447534&gh_jid=8447534"
+  },
   "greenhouse:elastic:8448281": {
    "at": "2026-12-10T09:45:55+00:00",
    "company": "Elastic",
@@ -96652,6 +96967,17 @@
    "status": "blocked-legitimacy",
    "title": "Director, Demand Generation",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8448281&gh_jid=8448281"
+  },
+  "greenhouse:elastic:8448284": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Elastic",
+   "reasons": [
+    "link not on a known ATS or company domain: https://jobs.elastic.co/jobs?gh_jid=8448284&gh_jid=8448284",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Marketing Intelligence Analyst",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8448284&gh_jid=8448284"
   },
   "greenhouse:elastic:8457046": {
    "at": "2026-12-08T18:40:03+00:00",
@@ -96872,6 +97198,17 @@
    "status": "blocked-legitimacy",
    "title": "Software Engineering Manager - Search Relevance - Elasticsearch",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8468827&gh_jid=8468827"
+  },
+  "greenhouse:elastic:8468914": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Elastic",
+   "reasons": [
+    "link not on a known ATS or company domain: https://jobs.elastic.co/jobs?gh_jid=8468914&gh_jid=8468914",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Principal Security Research Engineer, AI Security (Endpoint)",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8468914&gh_jid=8468914"
   },
   "greenhouse:elastic:8468926": {
    "at": "2026-12-16T17:21:03+00:00",
@@ -97136,6 +97473,28 @@
    "status": "blocked-legitimacy",
    "title": "Senior Software Engineer - Agent Framework ",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8495047&gh_jid=8495047"
+  },
+  "greenhouse:elastic:8495652": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Elastic",
+   "reasons": [
+    "link not on a known ATS or company domain: https://jobs.elastic.co/jobs?gh_jid=8495652&gh_jid=8495652",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Procurement Attorney",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8495652&gh_jid=8495652"
+  },
+  "greenhouse:elastic:8496639": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Elastic",
+   "reasons": [
+    "link not on a known ATS or company domain: https://jobs.elastic.co/jobs?gh_jid=8496639&gh_jid=8496639",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Procurement Attorney",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8496639&gh_jid=8496639"
   },
   "greenhouse:figma:5364702004": {
    "at": "2026-11-02T21:45:12+00:00",
@@ -100017,6 +100376,16 @@
    "title": "HRIS Program Manager, Integrations",
    "url": "https://boards.greenhouse.io/figma/jobs/6290543004?gh_jid=6290543004"
   },
+  "greenhouse:figma:6290596004": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Figma",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Revenue Accountant",
+   "url": "https://boards.greenhouse.io/figma/jobs/6290596004?gh_jid=6290596004"
+  },
   "greenhouse:figma:6291419004": {
    "at": "2026-12-16T05:59:28+00:00",
    "company": "Figma",
@@ -100026,6 +100395,16 @@
    "status": "rejected",
    "title": "Communications Manager (S\u00e3o Paulo, Brazil)",
    "url": "https://boards.greenhouse.io/figma/jobs/6291419004?gh_jid=6291419004"
+  },
+  "greenhouse:figma:6291572004": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Figma",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Manager, Sales - Figma Weave (New York, United States)",
+   "url": "https://boards.greenhouse.io/figma/jobs/6291572004?gh_jid=6291572004"
   },
   "greenhouse:gitlab:8396674002": {
    "at": "2026-09-29T15:41:27+00:00",
@@ -104964,6 +105343,16 @@
    "status": "rejected",
    "title": "Strategic Account Executive, Financial Services - US West ",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965167002"
+  },
+  "greenhouse:gitlab:8965446002": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "GitLab",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Engineering Manager, GitLab Delivery",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8965446002"
   },
   "greenhouse:gitlab:8965449002": {
    "at": "2026-12-09T21:13:52+00:00",
@@ -118412,6 +118801,17 @@
    "title": "Senior Business Operations & Strategy Analyst",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8473744"
   },
+  "greenhouse:mongodb:8474780": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8474780",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Manager, Solutions Architecture",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8474780"
+  },
   "greenhouse:mongodb:8476006": {
    "at": "2026-12-14T14:21:27+00:00",
    "company": "MongoDB",
@@ -118532,6 +118932,17 @@
    "status": "blocked-legitimacy",
    "title": "Solutions Architect - Dutch Speaking",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8487846"
+  },
+  "greenhouse:mongodb:8488379": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8488379",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Business Operations Analyst",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8488379"
   },
   "greenhouse:mongodb:8490743": {
    "at": "2026-12-16T17:21:03+00:00",
@@ -127885,6 +128296,17 @@
    "status": "blocked-legitimacy",
    "title": "Strategic Account Executive",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8488176"
+  },
+  "greenhouse:okta:8496426": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Okta",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.okta.com/company/careers/job-listing/?gh_jid=8496426",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Strategic Account Executive",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8496426"
   },
   "greenhouse:pinterest:5412514": {
    "at": "2026-09-29T15:41:30+00:00",
@@ -149811,6 +150233,16 @@
    "title": "Account Executive, Hunter (Stripe Crypto)",
    "url": "https://stripe.com/jobs/search?gh_jid=8447251"
   },
+  "greenhouse:stripe:8447253": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Services Consultant - Professional Services",
+   "url": "https://stripe.com/jobs/search?gh_jid=8447253"
+  },
   "greenhouse:stripe:8447255": {
    "at": "2026-12-10T09:45:55+00:00",
    "company": "Stripe",
@@ -150041,6 +150473,16 @@
    "title": "People Systems Recruiting Administrator",
    "url": "https://stripe.com/jobs/search?gh_jid=8469541"
   },
+  "greenhouse:stripe:8470912": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Account Executive, Enterprise (Grower)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8470912"
+  },
   "greenhouse:stripe:8474306": {
    "at": "2026-12-11T23:40:05+00:00",
    "company": "Stripe",
@@ -150091,6 +150533,16 @@
    "title": "Staff Software Engineer, Core Infrastructure",
    "url": "https://stripe.com/jobs/search?gh_jid=8477185"
   },
+  "greenhouse:stripe:8477558": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Engineering Manager, Dashboard Agentic Experiences",
+   "url": "https://stripe.com/jobs/search?gh_jid=8477558"
+  },
   "greenhouse:stripe:8477562": {
    "at": "2026-12-16T05:59:28+00:00",
    "company": "Stripe",
@@ -150110,6 +150562,16 @@
    "status": "rejected",
    "title": "Finance & Strategy Analyst, Crypto",
    "url": "https://stripe.com/jobs/search?gh_jid=8477964"
+  },
+  "greenhouse:stripe:8477968": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Fraud Strategist",
+   "url": "https://stripe.com/jobs/search?gh_jid=8477968"
   },
   "greenhouse:stripe:8484847": {
    "at": "2026-12-15T12:03:03+00:00",
@@ -153050,6 +153512,16 @@
    "status": "blocked-legitimacy",
    "title": "Executive Business Partner",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8396113"
+  },
+  "greenhouse:twilio:8396149": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Twilio",
+   "reasons": [
+    "scam-style wording: 'gift cards'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr Architect, Machine Learning \u2013 Identity, Fraud & Risk",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8396149"
   },
   "greenhouse:twilio:8396809": {
    "at": "2026-11-18T00:59:56+00:00",
@@ -157987,6 +158459,16 @@
    "title": "Forward Deployed Site Reliability Engineer - US Government",
    "url": "https://jobs.lever.co/palantir/a194220b-684a-4b4e-b918-1f70154b464c"
   },
+  "lever:palantir:a20e5085-3a36-497e-bf09-11de7f3cb87e": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Palantir",
+   "reasons": [
+    "location: Warsaw, Poland"
+   ],
+   "status": "rejected",
+   "title": "Forward Deployed Software Engineer - Commercial",
+   "url": "https://jobs.lever.co/palantir/a20e5085-3a36-497e-bf09-11de7f3cb87e"
+  },
   "lever:palantir:a237973c-cb29-41fe-9c80-416e6f42e087": {
    "at": "2026-09-29T15:41:30+00:00",
    "company": "Palantir",
@@ -158536,6 +159018,16 @@
    "status": "rejected",
    "title": "Contract Operations",
    "url": "https://jobs.lever.co/palantir/bf3792b7-f485-47a3-ad8c-97c2d793207b"
+  },
+  "lever:palantir:bf718bd3-b2ef-451e-8033-cb4d2d9c094b": {
+   "at": "2026-12-17T00:14:54+00:00",
+   "company": "Palantir",
+   "reasons": [
+    "location: Warsaw, Poland"
+   ],
+   "status": "rejected",
+   "title": "Forward Deployed Software Engineer",
+   "url": "https://jobs.lever.co/palantir/bf718bd3-b2ef-451e-8033-cb4d2d9c094b"
   },
   "lever:palantir:c0b60d64-1244-4270-9d55-14115c97c24b": {
    "at": "2026-09-29T15:41:31+00:00",
