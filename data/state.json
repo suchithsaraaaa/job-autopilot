@@ -3282,6 +3282,16 @@
    "title": "Senior Full-Stack Engineer, Internal Applications ",
    "url": "https://jobs.ashbyhq.com/cohere/7133d205-5421-4336-a8e2-6037b5f55073"
   },
+  "ashby:cohere:72a20be2-ca94-4b48-9c5a-23d4046dd6fb": {
+   "at": "2026-12-19T05:22:49+00:00",
+   "company": "Cohere",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Account Executive, US Federal Defense and Intelligence ",
+   "url": "https://jobs.ashbyhq.com/cohere/72a20be2-ca94-4b48-9c5a-23d4046dd6fb"
+  },
   "ashby:cohere:732c05f5-a9ec-43a3-9ae4-3ec7f7630fff": {
    "at": "2026-09-29T15:41:33+00:00",
    "company": "Cohere",
@@ -13284,6 +13294,16 @@
    "title": "Advanced User Education Lead",
    "url": "https://jobs.ashbyhq.com/openai/04050b95-dde6-48c4-a5a2-1a9691560e82"
   },
+  "ashby:openai:042f6744-51b0-49fa-b24f-c3c796f54dee": {
+   "at": "2026-12-19T05:22:49+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Executive Recruiter, AMER",
+   "url": "https://jobs.ashbyhq.com/openai/042f6744-51b0-49fa-b24f-c3c796f54dee"
+  },
   "ashby:openai:04435c05-7a05-4802-894d-c173327fbac8": {
    "at": "2026-09-29T15:41:31+00:00",
    "company": "OpenAI",
@@ -21158,6 +21178,16 @@
    "title": "Data Scientist, B2B Demand Generation, Growth & Measurement",
    "url": "https://jobs.ashbyhq.com/openai/7f299784-2c75-4d73-99e5-1e5043ec7b48"
   },
+  "ashby:openai:7f34040e-6963-42bc-be3b-c022e6e205b5": {
+   "at": "2026-12-19T05:22:49+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Sustaining Test Engineer",
+   "url": "https://jobs.ashbyhq.com/openai/7f34040e-6963-42bc-be3b-c022e6e205b5"
+  },
   "ashby:openai:7f4c5eef-37f9-4454-a1fb-ef1e66b075d9": {
    "at": "2026-09-29T15:41:33+00:00",
    "company": "OpenAI",
@@ -28418,6 +28448,16 @@
    "title": "Growth - Lifecycle Lead",
    "url": "https://jobs.ashbyhq.com/openai/ef84553e-e02b-4904-a348-710ea8e37346"
   },
+  "ashby:openai:ef8f230d-8d8a-4899-870e-4b5675311d4e": {
+   "at": "2026-12-19T05:22:49+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Manufacturing & Quality Engineer, Full Manufacturing Processes L6 - L10",
+   "url": "https://jobs.ashbyhq.com/openai/ef8f230d-8d8a-4899-870e-4b5675311d4e"
+  },
   "ashby:openai:efa4ffde-fc8e-4ec7-a31f-77b22f07bcfb": {
    "at": "2026-12-03T02:31:24+00:00",
    "company": "OpenAI",
@@ -29935,6 +29975,16 @@
    "status": "rejected",
    "title": "Member of Technical Staff (Software Engineer, API Platform)",
    "url": "https://jobs.ashbyhq.com/perplexity/3f800e42-7c48-4f9a-9b12-43ee23e52516"
+  },
+  "ashby:perplexity:3fbe6afb-ef01-470f-92ad-ed77aab0b7cd": {
+   "at": "2026-12-19T05:22:49+00:00",
+   "company": "Perplexity",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Strategic Account Executive",
+   "url": "https://jobs.ashbyhq.com/Perplexity/3fbe6afb-ef01-470f-92ad-ed77aab0b7cd"
   },
   "ashby:perplexity:4014cd23-8155-49b3-a3c8-d1b3a7e75460": {
    "at": "2026-10-05T22:03:40+00:00",
@@ -35724,6 +35774,16 @@
    "title": "Support Engineer (APAC)",
    "url": "https://jobs.ashbyhq.com/supabase/142135ae-a15f-4ec7-90bb-cb4e7968bc09"
   },
+  "ashby:supabase:14a394e1-2325-4a8d-9506-e109ed8d0902": {
+   "at": "2026-12-19T05:22:49+00:00",
+   "company": "Supabase",
+   "reasons": [
+    "title excluded (seniority/other field)"
+   ],
+   "status": "rejected",
+   "title": "Support Associate",
+   "url": "https://jobs.ashbyhq.com/supabase/14a394e1-2325-4a8d-9506-e109ed8d0902"
+  },
   "ashby:supabase:161645ae-4043-4af1-92c5-2bd0183dd4d6": {
    "at": "2026-12-04T04:27:33+00:00",
    "company": "Supabase",
@@ -35743,6 +35803,16 @@
    "status": "rejected",
    "title": "Engineering Manager - Warehouse",
    "url": "https://jobs.ashbyhq.com/supabase/172bd71c-ef91-4e6c-844d-4fcd726886ba"
+  },
+  "ashby:supabase:1775ca5d-5357-4ceb-bf76-7158f3d82dfe": {
+   "at": "2026-12-19T05:22:49+00:00",
+   "company": "Supabase",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Support Manager",
+   "url": "https://jobs.ashbyhq.com/supabase/1775ca5d-5357-4ceb-bf76-7158f3d82dfe"
   },
   "ashby:supabase:180257c0-ad46-4fae-b34f-36d8ddc2fe2e": {
    "at": "2026-09-29T15:41:34+00:00",
@@ -49462,6 +49532,26 @@
    "title": "Site Lead, Data Center Security Operations",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
   },
+  "greenhouse:anthropic:5514347008": {
+   "at": "2026-12-19T05:22:48+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Financial Controls & Governance, Corporate Controllership",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514347008"
+  },
+  "greenhouse:anthropic:5514362008": {
+   "at": "2026-12-19T05:22:48+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Order Management Lead",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514362008"
+  },
   "greenhouse:anthropic:5514376008": {
    "at": "2026-12-18T22:06:38+00:00",
    "company": "Anthropic",
@@ -49471,6 +49561,16 @@
    "status": "rejected",
    "title": "Contracts Manager",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514376008"
+  },
+  "greenhouse:anthropic:5514560008": {
+   "at": "2026-12-19T05:22:48+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Research Operations, Security Labs",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514560008"
   },
   "greenhouse:anthropic:5514565008": {
    "at": "2026-12-18T22:06:38+00:00",
@@ -49501,6 +49601,16 @@
    "status": "rejected",
    "title": "Staff+ Security Engineer, Public Sector",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515271008"
+  },
+  "greenhouse:anthropic:5515668008": {
+   "at": "2026-12-19T05:22:48+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Staff+ Hypervisor Engineer, Security Labs",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515668008"
   },
   "greenhouse:cloudflare:5390243": {
    "at": "2026-09-29T15:41:25+00:00",
@@ -58561,6 +58671,36 @@
    "status": "rejected",
    "title": "Territory Account Executive, Digital Natives",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8499831?gh_jid=8499831"
+  },
+  "greenhouse:cloudflare:8499944": {
+   "at": "2026-12-19T05:22:48+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "University / Early Talent Recruiter",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8499944?gh_jid=8499944"
+  },
+  "greenhouse:cloudflare:8502397": {
+   "at": "2026-12-19T05:22:48+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title excluded (seniority/other field)"
+   ],
+   "status": "rejected",
+   "title": "Intern Program Manager (12 month contract)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8502397?gh_jid=8502397"
+  },
+  "greenhouse:cloudflare:8502417": {
+   "at": "2026-12-19T05:22:48+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title excluded (seniority/other field)"
+   ],
+   "status": "rejected",
+   "title": "Intern Program Manager (12 month contract)",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8502417?gh_jid=8502417"
   },
   "greenhouse:coinbase:6784618": {
    "at": "2026-09-29T15:41:30+00:00",
@@ -79670,6 +79810,17 @@
    "status": "blocked-legitimacy",
    "title": "Staff Business System Analyst, FP&A",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980040002"
+  },
+  "greenhouse:databricks:8980148002": {
+   "at": "2026-12-19T05:22:48+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8980148002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Forward Deployed Engineer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980148002"
   },
   "greenhouse:databricks:8980150002": {
    "at": "2026-12-15T12:03:03+00:00",
@@ -162300,6 +162451,16 @@
    "status": "rejected",
    "title": "Talent Strategist",
    "url": "https://jobs.lever.co/palantir/ef824a5d-0932-4f96-9347-2e66cd5a7b83"
+  },
+  "lever:palantir:f10a06c2-0589-4b4b-8a4d-04deac23c82d": {
+   "at": "2026-12-19T05:22:49+00:00",
+   "company": "Palantir",
+   "reasons": [
+    "location: Warsaw, Poland"
+   ],
+   "status": "rejected",
+   "title": "Forward Deployed Software Engineer, New Grad - Commercial",
+   "url": "https://jobs.lever.co/palantir/f10a06c2-0589-4b4b-8a4d-04deac23c82d"
   },
   "lever:palantir:f163223b-db5d-4c6d-b73f-0a2eaf85583f": {
    "at": "2026-11-04T17:19:45+00:00",
