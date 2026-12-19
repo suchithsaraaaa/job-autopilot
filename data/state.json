@@ -31666,6 +31666,16 @@
    "title": "Product Operations Specialist | Generalist",
    "url": "https://jobs.ashbyhq.com/ramp/081dbe29-8a06-4cb2-bda5-4b0bfb35c2e8"
   },
+  "ashby:ramp:085e48b9-793b-4d35-840f-bd3f36640648": {
+   "at": "2026-12-19T12:23:38+00:00",
+   "company": "Ramp",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Organic Growth Lead, International",
+   "url": "https://jobs.ashbyhq.com/ramp/085e48b9-793b-4d35-840f-bd3f36640648"
+  },
   "ashby:ramp:09360e92-fc95-4ba6-9611-dfefd60b13ce": {
    "at": "2026-10-22T21:42:11+00:00",
    "company": "Ramp",
@@ -32185,6 +32195,16 @@
    "status": "rejected",
    "title": "Commercial Account Executive, Canada",
    "url": "https://jobs.ashbyhq.com/ramp/3f94674f-6af8-4e10-9631-77b1b0a410bf"
+  },
+  "ashby:ramp:3ff6def4-63a5-4b36-b762-6e13c6f7f0c7": {
+   "at": "2026-12-19T12:23:38+00:00",
+   "company": "Ramp",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Field and Events Marketing Manager, Canada",
+   "url": "https://jobs.ashbyhq.com/ramp/3ff6def4-63a5-4b36-b762-6e13c6f7f0c7"
   },
   "ashby:ramp:40295bb5-3b56-4544-b7fb-5c1b20383525": {
    "at": "2026-10-09T01:15:37+00:00",
@@ -33436,6 +33456,16 @@
    "title": "People Business Partner, G&A",
    "url": "https://jobs.ashbyhq.com/ramp/a5c7c68a-33f9-4f78-929e-29b58f26d22a"
   },
+  "ashby:ramp:a6f959cb-1076-40d5-bfd1-7293cc77826b": {
+   "at": "2026-12-19T12:23:38+00:00",
+   "company": "Ramp",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Paid Growth Lead, International",
+   "url": "https://jobs.ashbyhq.com/ramp/a6f959cb-1076-40d5-bfd1-7293cc77826b"
+  },
   "ashby:ramp:a808d519-404a-4aee-9189-2b1ad62d0330": {
    "at": "2026-10-15T04:48:32+00:00",
    "company": "Ramp",
@@ -34189,6 +34219,16 @@
    "status": "rejected",
    "title": "Technical Sourcer | Engineering (Contract)",
    "url": "https://jobs.ashbyhq.com/ramp/e8e96e0c-3780-42ed-8297-1ccfa505cd94"
+  },
+  "ashby:ramp:e963a548-bf8f-4788-8a5f-25f25926def1": {
+   "at": "2026-12-19T12:23:38+00:00",
+   "company": "Ramp",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Field and Events Marketing Manager, UK",
+   "url": "https://jobs.ashbyhq.com/ramp/e963a548-bf8f-4788-8a5f-25f25926def1"
   },
   "ashby:ramp:ec51d0aa-a167-4c38-b955-07c55057267d": {
    "at": "2026-10-08T18:53:40+00:00",
@@ -126252,6 +126292,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Software Engineer - Advanced Threat Protection",
    "url": "https://www.okta.com/company/careers/opportunity/8242443?gh_jid=8242443"
+  },
+  "greenhouse:okta:8242449": {
+   "at": "2026-12-19T12:23:38+00:00",
+   "company": "Okta",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.okta.com/company/careers/job-listing/?gh_jid=8242449",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior software engineer",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8242449"
   },
   "greenhouse:okta:8242557": {
    "at": "2026-10-05T05:49:00+00:00",
