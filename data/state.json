@@ -10664,6 +10664,16 @@
    "title": "Compute Strategy & Operations Lead",
    "url": "https://jobs.ashbyhq.com/modal/f1465314-5f6c-4c28-89f1-55a4ae6e11c0"
   },
+  "ashby:modal:f309f14a-064c-43fd-bef4-bef17be8525d": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "Modal",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Field Marketing Manager",
+   "url": "https://jobs.ashbyhq.com/modal/f309f14a-064c-43fd-bef4-bef17be8525d"
+  },
   "ashby:modal:f3b0e8e8-d7f5-441c-9a83-d7711543f541": {
    "at": "2026-09-30T06:59:09+00:00",
    "company": "Modal",
@@ -15203,6 +15213,16 @@
    "status": "rejected",
    "title": "Frontend Software Engineer, ChatGPT Space",
    "url": "https://jobs.ashbyhq.com/openai/1f99d5d3-4512-4247-aaba-3133a3dabf5a"
+  },
+  "ashby:openai:1f9c3666-82c8-45a7-8d4b-633a265ce996": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "location: San Francisco"
+   ],
+   "status": "rejected",
+   "title": "Data Scientist, Identity",
+   "url": "https://jobs.ashbyhq.com/openai/1f9c3666-82c8-45a7-8d4b-633a265ce996"
   },
   "ashby:openai:1faee5e7-3b2f-4d8c-9a6f-ff0f2a4a42a7": {
    "at": "2026-09-29T15:41:31+00:00",
@@ -22108,6 +22128,16 @@
    "title": "IT Support Dublin, EMEA Regional Lead",
    "url": "https://jobs.ashbyhq.com/openai/8c460221-77ba-4120-b74e-3b1ad7c82818"
   },
+  "ashby:openai:8c528169-a243-4145-9611-b1455fa269ac": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Sales Manager, Mid-Market ",
+   "url": "https://jobs.ashbyhq.com/openai/8c528169-a243-4145-9611-b1455fa269ac"
+  },
   "ashby:openai:8c95db0d-982e-43cf-95e4-e30cb09e6c9c": {
    "at": "2026-09-29T15:41:33+00:00",
    "company": "OpenAI",
@@ -27657,6 +27687,16 @@
    "status": "rejected",
    "title": "Software Engineer, Delivery / CD",
    "url": "https://jobs.ashbyhq.com/openai/e14fc37c-7ae5-4a6b-ba0d-a36860cf9bb2"
+  },
+  "ashby:openai:e168a834-152f-4e02-a028-7d153685e782": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Growth Lead, Korea",
+   "url": "https://jobs.ashbyhq.com/openai/e168a834-152f-4e02-a028-7d153685e782"
   },
   "ashby:openai:e1823ba3-a94c-410f-b064-217a1d71c866": {
    "at": "2026-11-24T23:56:22+00:00",
@@ -49892,6 +49932,16 @@
    "title": "Research Operations, Security Labs",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514565008"
   },
+  "greenhouse:anthropic:5514581008": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Enforcement Lead, Agentic Alignment and Frontier Technical Harms",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514581008"
+  },
   "greenhouse:anthropic:5515203008": {
    "at": "2026-12-18T22:06:38+00:00",
    "company": "Anthropic",
@@ -49921,6 +49971,16 @@
    "status": "rejected",
    "title": "Corporate Compliance Officer",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515236008"
+  },
+  "greenhouse:anthropic:5515268008": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Staff+ Security Engineer, Strategic Initiatives",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5515268008"
   },
   "greenhouse:anthropic:5515271008": {
    "at": "2026-12-18T22:06:38+00:00",
@@ -80377,6 +80437,17 @@
    "title": "Forward Deployed Engineer- Montreal, CA",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980152002"
   },
+  "greenhouse:databricks:8980584002": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8980584002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980584002"
+  },
   "greenhouse:databricks:8980913002": {
    "at": "2026-12-11T23:40:05+00:00",
    "company": "Databricks",
@@ -89143,6 +89214,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Partner Manager - Channels (Security)",
    "url": "https://careers.datadoghq.com/detail/8505709/?gh_jid=8505709"
+  },
+  "greenhouse:datadog:8508709": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "Datadog",
+   "reasons": [
+    "link not on a known ATS or company domain: https://careers.datadoghq.com/detail/8508709/?gh_jid=8508709",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Enterprise IT Support",
+   "url": "https://careers.datadoghq.com/detail/8508709/?gh_jid=8508709"
   },
   "greenhouse:discord:8214127002": {
    "at": "2026-09-29T15:41:30+00:00",
@@ -117611,6 +117693,17 @@
    "title": "Field Marketing Manager",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8236841"
   },
+  "greenhouse:mongodb:8237571": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8237571",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Data Analyst",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8237571"
+  },
   "greenhouse:mongodb:8237572": {
    "at": "2026-10-06T16:00:06+00:00",
    "company": "MongoDB",
@@ -122076,6 +122169,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Engagement Manager",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8491171"
+  },
+  "greenhouse:mongodb:8492703": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8492703",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Regional Vice President / Country Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8492703"
   },
   "greenhouse:mongodb:8495000": {
    "at": "2026-12-18T17:44:33+00:00",
@@ -135962,6 +136066,17 @@
    "title": "Sr. Systems Engineer, Procurement Team",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8470928"
   },
+  "greenhouse:pinterest:8474066": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8474066",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Technical Program Manager",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8474066"
+  },
   "greenhouse:pinterest:8474621": {
    "at": "2026-12-17T19:46:34+00:00",
    "company": "Pinterest",
@@ -136036,6 +136151,16 @@
    "status": "blocked-legitimacy",
    "title": "Associate Manager, AEO",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694487005"
+  },
+  "greenhouse:razorpaysoftwareprivatelimited:4694507005": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "Razorpay",
+   "reasons": [
+    "scam-style wording: 'WhatsApp'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Product Manager",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4694507005"
   },
   "greenhouse:razorpaysoftwareprivatelimited:4697514005": {
    "at": "2026-09-29T15:41:20+00:00",
@@ -153865,6 +153990,16 @@
    "title": "Senior Program Manager, Event Design",
    "url": "https://stripe.com/jobs/search?gh_jid=8461461"
   },
+  "greenhouse:stripe:8462861": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Account Executive, Startup (China Market)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8462861"
+  },
   "greenhouse:stripe:8462863": {
    "at": "2026-12-17T13:19:15+00:00",
    "company": "Stripe",
@@ -154404,6 +154539,16 @@
    "status": "rejected",
    "title": "Global Product, Licensing & Expansion Manager",
    "url": "https://stripe.com/jobs/search?gh_jid=8502393"
+  },
+  "greenhouse:stripe:8505825": {
+   "at": "2026-12-22T10:23:54+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Solutions Architect (Southeast Asia)",
+   "url": "https://stripe.com/jobs/search?gh_jid=8505825"
   },
   "greenhouse:twilio:6372770": {
    "at": "2026-09-29T15:41:28+00:00",
