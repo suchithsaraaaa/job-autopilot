@@ -23752,6 +23752,16 @@
    "title": "Head of UK, Ad Solutions",
    "url": "https://jobs.ashbyhq.com/openai/a3ee806c-74c3-4e51-a773-203555f885fe"
   },
+  "ashby:openai:a419f833-613c-4530-9c34-bcd578cd27c3": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Head of AI Transformation, APAC",
+   "url": "https://jobs.ashbyhq.com/openai/a419f833-613c-4530-9c34-bcd578cd27c3"
+  },
   "ashby:openai:a4332746-163e-4506-b62a-90758fb7a950": {
    "at": "2026-09-29T15:41:32+00:00",
    "company": "OpenAI",
@@ -35615,6 +35625,16 @@
    "status": "rejected",
    "title": "DevOps Engineer",
    "url": "https://jobs.ashbyhq.com/sarvam/d2d593e6-be5a-4431-b1fa-86f18d1c7edf"
+  },
+  "ashby:sarvam:d473648c-ce2f-4611-b547-5615d50cc531": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Sarvam AI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Audio Data Annotators",
+   "url": "https://jobs.ashbyhq.com/sarvam/d473648c-ce2f-4611-b547-5615d50cc531"
   },
   "ashby:sarvam:d71ec2a3-3de6-4380-95f6-41cfc2bbdbf2": {
    "at": "2026-10-06T06:28:17+00:00",
@@ -50262,6 +50282,16 @@
    "title": "Safeguards Enforcement Analyst, Account Abuse",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518026008"
   },
+  "greenhouse:anthropic:5518785008": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Head of Strategy & Operations, Hiring Programs",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5518785008"
+  },
   "greenhouse:cloudflare:5390243": {
    "at": "2026-09-29T15:41:25+00:00",
    "company": "Cloudflare",
@@ -59161,6 +59191,16 @@
    "status": "rejected",
    "title": "Senior Account Executive, Strategic Accounts ",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8484655?gh_jid=8484655"
+  },
+  "greenhouse:cloudflare:8484836": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Marketing Manager - Japan",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8484836?gh_jid=8484836"
   },
   "greenhouse:cloudflare:8485020": {
    "at": "2026-12-18T09:45:44+00:00",
@@ -68302,6 +68342,17 @@
    "title": "Sr. Manager, Field Engineering",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438767002"
   },
+  "greenhouse:databricks:8438773002": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8438773002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8438773002"
+  },
   "greenhouse:databricks:8438777002": {
    "at": "2026-09-29T15:41:23+00:00",
    "company": "Databricks",
@@ -77080,6 +77131,17 @@
    "title": "Solutions Architect (Pre-sales) - Utilities/ Energy",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874896002"
   },
+  "greenhouse:databricks:8874900002": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Solutions Architect",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8874900002"
+  },
   "greenhouse:databricks:8874902002": {
    "at": "2026-12-03T02:31:24+00:00",
    "company": "Databricks",
@@ -80984,6 +81046,28 @@
    "status": "blocked-legitimacy",
    "title": "Founding Engineer (Staff level), Stealth AI Product",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8997347002"
+  },
+  "greenhouse:databricks:8998188002": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Solutions Architect (Pre-sales) - Utilities/ Energy",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998188002"
+  },
+  "greenhouse:databricks:8998190002": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Solutions Architect (Pre-sales) \u2013 Manufacturing & Automotive",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002"
   },
   "greenhouse:datadog:1497543": {
    "at": "2026-09-29T15:41:26+00:00",
@@ -90519,6 +90603,16 @@
    "status": "rejected",
    "title": "Senior IT Ops Engineer, Endpoints",
    "url": "https://job-boards.greenhouse.io/discord/jobs/8989106002"
+  },
+  "greenhouse:discord:8992991002": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Discord",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Account Executive (Restaurants, CPG & Retail)",
+   "url": "https://job-boards.greenhouse.io/discord/jobs/8992991002"
   },
   "greenhouse:elastic:7348426": {
    "at": "2026-09-29T15:41:28+00:00",
@@ -121541,6 +121635,17 @@
    "title": "Senior Manager, India local Accounting and Compliance",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8431995"
   },
+  "greenhouse:mongodb:8432479": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8432479",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Technical Account Manager",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8432479"
+  },
   "greenhouse:mongodb:8432647": {
    "at": "2026-12-02T02:50:22+00:00",
    "company": "MongoDB",
@@ -122783,6 +122888,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Manager, Solutions Architecture",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8500534"
+  },
+  "greenhouse:mongodb:8500971": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8500971",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Solutions Architect (Modernization Specialist)",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8500971"
   },
   "greenhouse:observeai:5107653008": {
    "at": "2026-09-30T06:59:07+00:00",
@@ -136735,6 +136851,17 @@
    "title": "Sr. Staff Technical Program Manager, Monetization",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8499452"
   },
+  "greenhouse:pinterest:8505947": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8505947",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Client Account Manager (12 Months Fixed Term)",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8505947"
+  },
   "greenhouse:razorpaysoftwareprivatelimited:4651045005": {
    "at": "2026-09-29T15:41:20+00:00",
    "company": "Razorpay",
@@ -138054,6 +138181,16 @@
    "status": "blocked-legitimacy",
    "title": "Executive, Finance",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764687005"
+  },
+  "greenhouse:razorpaysoftwareprivatelimited:4764692005": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Razorpay",
+   "reasons": [
+    "scam-style wording: 'WhatsApp'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Analyst, Risk Management",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764692005"
   },
   "greenhouse:razorpaysoftwareprivatelimited:4765352005": {
    "at": "2026-12-17T13:19:15+00:00",
@@ -152453,6 +152590,16 @@
    "title": "Crypto S&O ",
    "url": "https://stripe.com/jobs/search?gh_jid=8348469"
   },
+  "greenhouse:stripe:8348606": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Sales Manager, Velocity Platforms, Hunter",
+   "url": "https://stripe.com/jobs/search?gh_jid=8348606"
+  },
   "greenhouse:stripe:8348731": {
    "at": "2026-11-04T17:19:45+00:00",
    "company": "Stripe",
@@ -159960,6 +160107,16 @@
    "status": "rejected",
    "title": "Manager Partnership",
    "url": "https://jobs.lever.co/meesho/90bd9dc0-07c0-4461-8d02-4a562eb87004"
+  },
+  "lever:meesho:9205b29b-1f94-46b9-93b9-585cb0aebcd9": {
+   "at": "2026-12-23T10:17:42+00:00",
+   "company": "Meesho",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Product Manager II - Ranking",
+   "url": "https://jobs.lever.co/meesho/9205b29b-1f94-46b9-93b9-585cb0aebcd9"
   },
   "lever:meesho:93e6d880-d65e-4764-b280-8ea2eb85b7c7": {
    "at": "2026-11-24T13:51:53+00:00",
