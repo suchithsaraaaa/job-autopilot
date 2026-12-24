@@ -3562,6 +3562,16 @@
    "title": "Solutions Architect",
    "url": "https://jobs.ashbyhq.com/cohere/7ee4a779-dc7d-48ea-af81-0a8b0a79f1cd"
   },
+  "ashby:cohere:7f4b2bb9-0de4-4c98-944e-2607fd72e51a": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Cohere",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Talent Attraction & Experience Lead (Contract)",
+   "url": "https://jobs.ashbyhq.com/cohere/7f4b2bb9-0de4-4c98-944e-2607fd72e51a"
+  },
   "ashby:cohere:80c4460f-21f8-4162-aa28-fd8ad294b715": {
    "at": "2026-09-29T15:41:33+00:00",
    "company": "Cohere",
@@ -71167,6 +71177,17 @@
    "title": "Technical Program Manager",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8578144002"
   },
+  "greenhouse:databricks:8578146002": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8578146002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "\u30c7\u30ea\u30d0\u30ea\u30fc\u30bd\u30ea\u30e5\u30fc\u30b7\u30e7\u30f3\u30a2\u30fc\u30ad\u30c6\u30af\u30c8",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8578146002"
+  },
   "greenhouse:databricks:8578155002": {
    "at": "2026-09-29T15:41:23+00:00",
    "company": "Databricks",
@@ -80803,6 +80824,17 @@
    "title": "Sr. Executive Assistant",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8973446002"
   },
+  "greenhouse:databricks:8974241002": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Solutions Architect (Pre-sales) \u2013 Manufacturing & Automotive",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8974241002"
+  },
   "greenhouse:databricks:8974807002": {
    "at": "2026-12-09T21:13:52+00:00",
    "company": "Databricks",
@@ -81374,6 +81406,28 @@
    "status": "blocked-legitimacy",
    "title": "Solutions Architect (Pre-sales) \u2013 Manufacturing & Automotive",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998190002"
+  },
+  "greenhouse:databricks:8998855002": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Workday Integration Developer",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8998855002"
+  },
+  "greenhouse:databricks:8999628002": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Specialist Solutions Architect (Data Warehousing) ",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8999628002"
   },
   "greenhouse:datadog:1497543": {
    "at": "2026-09-29T15:41:26+00:00",
@@ -100754,6 +100808,17 @@
    "title": "Software Engineer II - Kibana Platform Security",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8501891&gh_jid=8501891"
   },
+  "greenhouse:elastic:8502498": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Elastic",
+   "reasons": [
+    "link not on a known ATS or company domain: https://jobs.elastic.co/jobs?gh_jid=8502498&gh_jid=8502498",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Portfolio Analyst",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8502498&gh_jid=8502498"
+  },
   "greenhouse:elastic:8507421": {
    "at": "2026-12-22T02:42:39+00:00",
    "company": "Elastic",
@@ -109665,6 +109730,16 @@
    "title": "Regional Sales Director, Federal Civilian",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995165002"
   },
+  "greenhouse:gitlab:8995480002": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "GitLab",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Solutions Architect - Financial Services",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995480002"
+  },
   "greenhouse:gitlab:8995507002": {
    "at": "2026-12-22T19:24:33+00:00",
    "company": "GitLab",
@@ -109695,6 +109770,36 @@
    "title": "Manager, Support Engineering (EMEA)",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8995871002"
   },
+  "greenhouse:gitlab:8997893002": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "GitLab",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Solutions Architect (West)",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8997893002"
+  },
+  "greenhouse:gitlab:8997945002": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "GitLab",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Solutions Architect (SMB)",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8997945002"
+  },
+  "greenhouse:gitlab:8998729002": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "GitLab",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "New Business Account Executive - DACH",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998729002"
+  },
   "greenhouse:gitlab:8998998002": {
    "at": "2026-12-24T01:32:07+00:00",
    "company": "GitLab",
@@ -109704,6 +109809,16 @@
    "status": "rejected",
    "title": "Engineering & Product Enablement Partner",
    "url": "https://job-boards.greenhouse.io/gitlab/jobs/8998998002"
+  },
+  "greenhouse:gitlab:8999384002": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "GitLab",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Revenue Analytics Analyst ",
+   "url": "https://job-boards.greenhouse.io/gitlab/jobs/8999384002"
   },
   "greenhouse:gleanwork:4006731005": {
    "at": "2026-09-30T06:59:08+00:00",
@@ -137496,6 +137611,17 @@
    "title": "Sr. Client Partner, Mid-Market",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510403"
   },
+  "greenhouse:pinterest:8510405": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510405",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Client Account Manager, Mid-Market, Germany",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510405"
+  },
   "greenhouse:pinterest:8510409": {
    "at": "2026-12-23T19:05:38+00:00",
    "company": "Pinterest",
@@ -137518,6 +137644,17 @@
    "title": "Client Partner II",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510415"
   },
+  "greenhouse:pinterest:8510417": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510417",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Client Partner, Mid-Market France",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510417"
+  },
   "greenhouse:pinterest:8510427": {
    "at": "2026-12-23T19:05:38+00:00",
    "company": "Pinterest",
@@ -137539,6 +137676,28 @@
    "status": "blocked-legitimacy",
    "title": "Client Account Manager II",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510429"
+  },
+  "greenhouse:pinterest:8510433": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510433",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Industry Manager, Mid-Market, Germany",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433"
+  },
+  "greenhouse:pinterest:8510439": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510439",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Client Account Manager, Mid-Market France",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439"
   },
   "greenhouse:razorpaysoftwareprivatelimited:4651045005": {
    "at": "2026-09-29T15:41:20+00:00",
@@ -159797,6 +159956,16 @@
    "status": "blocked-legitimacy",
    "title": "Director, New Business Sales North",
    "url": "https://job-boards.greenhouse.io/twilio/jobs/8508409"
+  },
+  "greenhouse:twilio:8511690": {
+   "at": "2026-12-24T18:51:42+00:00",
+   "company": "Twilio",
+   "reasons": [
+    "scam-style wording: 'gift cards'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Strategic Account Executive",
+   "url": "https://job-boards.greenhouse.io/twilio/jobs/8511690"
   },
   "lever:cred:09022710-e79a-4cf0-8060-df0e1cd64263": {
    "at": "2026-09-29T15:41:20+00:00",
