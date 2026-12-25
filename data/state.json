@@ -826,6 +826,16 @@
    "title": "Sales Development Representative - Inbound",
    "url": "https://jobs.ashbyhq.com/baseten/49aaa88c-75b5-4d4e-b726-28bfecd4300e"
   },
+  "ashby:baseten:49ca4009-751f-456d-8506-16190e4b5ff7": {
+   "at": "2026-12-25T01:24:29+00:00",
+   "company": "Baseten",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Brand Designer",
+   "url": "https://jobs.ashbyhq.com/baseten/49ca4009-751f-456d-8506-16190e4b5ff7"
+  },
   "ashby:baseten:4d91f30b-8c06-48c2-a56e-f48fc34968d4": {
    "at": "2026-09-30T06:59:09+00:00",
    "company": "Baseten",
@@ -3301,6 +3311,16 @@
    "status": "rejected",
    "title": "Forward Deployed Engineer, Agentic Platform (UK Public Sector)",
    "url": "https://jobs.ashbyhq.com/cohere/691982e3-9357-42e4-b4c3-a65cae906935"
+  },
+  "ashby:cohere:6986213a-a2c4-4fc4-9679-6c444d37dce3": {
+   "at": "2026-12-25T01:24:29+00:00",
+   "company": "Cohere",
+   "reasons": [
+    "title excluded (seniority/other field)"
+   ],
+   "status": "rejected",
+   "title": "Senior Software Engineer, North Foundation",
+   "url": "https://jobs.ashbyhq.com/cohere/6986213a-a2c4-4fc4-9679-6c444d37dce3"
   },
   "ashby:cohere:69a9ab2e-a7eb-4c4f-825a-5c25cf063900": {
    "at": "2026-09-29T15:41:33+00:00",
@@ -17309,6 +17329,16 @@
    "status": "rejected",
    "title": "Software Engineer, Manufacturing Infrastructure",
    "url": "https://jobs.ashbyhq.com/openai/3b08148d-085e-4835-9934-1b7f60e0fdce"
+  },
+  "ashby:openai:3b20d48a-a3a9-47cd-8f59-7a87d00e7e23": {
+   "at": "2026-12-25T01:24:29+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Head of Strategic Buying Programs",
+   "url": "https://jobs.ashbyhq.com/openai/3b20d48a-a3a9-47cd-8f59-7a87d00e7e23"
   },
   "ashby:openai:3b2d32bd-2549-43d0-8dc2-8469bece5336": {
    "at": "2026-09-29T15:41:33+00:00",
@@ -137622,6 +137652,17 @@
    "title": "Sr. Client Account Manager, Mid-Market, Germany",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510405"
   },
+  "greenhouse:pinterest:8510407": {
+   "at": "2026-12-25T01:24:29+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510407",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Client Partner, Mid-Market, Germany",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510407"
+  },
   "greenhouse:pinterest:8510409": {
    "at": "2026-12-23T19:05:38+00:00",
    "company": "Pinterest",
@@ -137632,6 +137673,17 @@
    "status": "blocked-legitimacy",
    "title": "Client Partner II, Mid-Market",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510409"
+  },
+  "greenhouse:pinterest:8510413": {
+   "at": "2026-12-25T01:24:29+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510413",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Client Account Manager, Mid-Market",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510413"
   },
   "greenhouse:pinterest:8510415": {
    "at": "2026-12-23T19:05:38+00:00",
@@ -137654,6 +137706,17 @@
    "status": "blocked-legitimacy",
    "title": "Client Partner, Mid-Market France",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510417"
+  },
+  "greenhouse:pinterest:8510419": {
+   "at": "2026-12-25T01:24:29+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510419",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Client Partner, Mid-Market, Germany",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510419"
   },
   "greenhouse:pinterest:8510427": {
    "at": "2026-12-23T19:05:38+00:00",
@@ -137688,6 +137751,17 @@
    "title": "Industry Manager, Mid-Market, Germany",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510433"
   },
+  "greenhouse:pinterest:8510435": {
+   "at": "2026-12-25T01:24:29+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510435",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Client Partner, Mid-Market Germany",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510435"
+  },
   "greenhouse:pinterest:8510439": {
    "at": "2026-12-24T18:51:42+00:00",
    "company": "Pinterest",
@@ -137698,6 +137772,28 @@
    "status": "blocked-legitimacy",
    "title": "Client Account Manager, Mid-Market France",
    "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510439"
+  },
+  "greenhouse:pinterest:8510441": {
+   "at": "2026-12-25T01:24:29+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510441",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Client Account Manager, Mid-Market, Germany",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510441"
+  },
+  "greenhouse:pinterest:8510445": {
+   "at": "2026-12-25T01:24:29+00:00",
+   "company": "Pinterest",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.pinterestcareers.com/jobs/?gh_jid=8510445",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Client Partner, Mid-Marker, Germany",
+   "url": "https://www.pinterestcareers.com/jobs/?gh_jid=8510445"
   },
   "greenhouse:razorpaysoftwareprivatelimited:4651045005": {
    "at": "2026-09-29T15:41:20+00:00",
