@@ -31856,6 +31856,16 @@
    "title": "IP Paralegal",
    "url": "https://jobs.ashbyhq.com/perplexity/e03bf342-0407-45aa-b084-9aaf6939eea5"
   },
+  "ashby:perplexity:e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2": {
+   "at": "2026-12-27T05:54:48+00:00",
+   "company": "Perplexity",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "AI Insights Lead",
+   "url": "https://jobs.ashbyhq.com/Perplexity/e0a58c4c-aabe-47c5-b5da-d5ce9ee657c2"
+  },
   "ashby:perplexity:e0e8188a-9c92-4795-82a5-7384f1b25bc7": {
    "at": "2026-09-29T15:41:34+00:00",
    "company": "Perplexity",
@@ -141934,6 +141944,56 @@
    "status": "rejected",
    "title": "Head of Mission Success",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4766564005"
+  },
+  "greenhouse:scaleai:4767068005": {
+   "at": "2026-12-27T05:54:48+00:00",
+   "company": "Scale AI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Strategic Projects Lead, Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767068005"
+  },
+  "greenhouse:scaleai:4767070005": {
+   "at": "2026-12-27T05:54:48+00:00",
+   "company": "Scale AI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Strategic Projects Lead, Legal Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767070005"
+  },
+  "greenhouse:scaleai:4767072005": {
+   "at": "2026-12-27T05:54:48+00:00",
+   "company": "Scale AI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Strategic Projects Lead, Finance Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767072005"
+  },
+  "greenhouse:scaleai:4767074005": {
+   "at": "2026-12-27T05:54:48+00:00",
+   "company": "Scale AI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Strategic Projects Lead, Scientific Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767074005"
+  },
+  "greenhouse:scaleai:4767076005": {
+   "at": "2026-12-27T05:54:48+00:00",
+   "company": "Scale AI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Strategic Projects Lead, Engineering / Design / Architecture Superintelligence ",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4767076005"
   },
   "greenhouse:stripe:5416444": {
    "at": "2026-09-29T15:41:24+00:00",
