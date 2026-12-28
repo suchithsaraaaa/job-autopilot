@@ -35636,6 +35636,14 @@
    "title": "Senior Software Engineer - Data Infrastructure",
    "url": "https://jobs.ashbyhq.com/sarvam/98a3eeee-68b8-4555-bdc6-3dd683980343"
   },
+  "ashby:sarvam:9b015b98-4dc8-4e28-9ea8-15152157a87e": {
+   "at": "2026-12-28T11:43:42+00:00",
+   "company": "Sarvam AI",
+   "score": 85,
+   "status": "notified",
+   "title": "Customer Experience Intern",
+   "url": "https://jobs.ashbyhq.com/sarvam/9b015b98-4dc8-4e28-9ea8-15152157a87e"
+  },
   "ashby:sarvam:9d8a0c6b-c391-46bf-960d-1b733f999863": {
    "at": "2026-11-24T02:16:40+00:00",
    "company": "Sarvam AI",
@@ -35826,6 +35834,16 @@
    "title": "Engagement Manager, Chanakya",
    "url": "https://jobs.ashbyhq.com/sarvam/c0406fe0-c8c0-44aa-aa3e-b879f2bf1049"
   },
+  "ashby:sarvam:c2e2e658-aa79-4805-a5ca-b33b9092b75b": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Sarvam AI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior iOS Engineer, Kivi",
+   "url": "https://jobs.ashbyhq.com/sarvam/c2e2e658-aa79-4805-a5ca-b33b9092b75b"
+  },
   "ashby:sarvam:c4099026-b194-4b16-8a12-c7ae1a9b51a0": {
    "at": "2026-09-29T15:41:21+00:00",
    "company": "Sarvam AI",
@@ -35975,6 +35993,16 @@
    "status": "rejected",
    "title": "ML Engineer (Training Infra), Foundational Models",
    "url": "https://jobs.ashbyhq.com/sarvam/e9fb1269-fc4b-4879-aa35-0b75a8c83611"
+  },
+  "ashby:sarvam:ea60e03a-dc05-4fe3-818e-f94f98404e19": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Sarvam AI",
+   "reasons": [
+    "full-stack role does not require Python/Django/Flask"
+   ],
+   "status": "rejected",
+   "title": "Full Stack Engineer, Kivi",
+   "url": "https://jobs.ashbyhq.com/sarvam/ea60e03a-dc05-4fe3-818e-f94f98404e19"
   },
   "ashby:sarvam:ef7f079b-6a1f-4b27-9cfb-a5f68fe825c7": {
    "at": "2026-09-29T15:41:21+00:00",
@@ -59882,6 +59910,16 @@
    "title": "Senior Public Policy Manager, North Asia",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8510984?gh_jid=8510984"
   },
+  "greenhouse:cloudflare:8511152": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior People Team Business Partner",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8511152?gh_jid=8511152"
+  },
   "greenhouse:coinbase:6784618": {
    "at": "2026-09-29T15:41:30+00:00",
    "company": "Coinbase",
@@ -78713,6 +78751,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Staff Software Engineer, AI Runtime",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8909305002"
+  },
+  "greenhouse:databricks:8910828002": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8910828002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Enterprise Hunter Account Executive - Malaysia",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8910828002"
   },
   "greenhouse:databricks:8910832002": {
    "at": "2026-12-16T17:21:03+00:00",
@@ -112180,6 +112229,16 @@
    "title": "CA Industrial Trainee",
    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4766971005"
   },
+  "greenhouse:gleanwork:4767037005": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Glean",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Partner Manager, Japan",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4767037005"
+  },
   "greenhouse:groww:4528370101": {
    "at": "2026-09-29T15:41:20+00:00",
    "company": "Groww",
@@ -123584,6 +123643,17 @@
    "status": "blocked-legitimacy",
    "title": "Regional Director, Enterprise",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8500222"
+  },
+  "greenhouse:mongodb:8500341": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8500341",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Manager, Workplace",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8500341"
   },
   "greenhouse:mongodb:8500534": {
    "at": "2026-12-21T10:46:05+00:00",
@@ -138835,6 +138905,16 @@
    "title": "Manager, Risk Management",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4753870005"
   },
+  "greenhouse:razorpaysoftwareprivatelimited:4754447005": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Razorpay",
+   "reasons": [
+    "scam-style wording: 'WhatsApp'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Communication Designer",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4754447005"
+  },
   "greenhouse:razorpaysoftwareprivatelimited:4754926005": {
    "at": "2026-11-18T11:51:49+00:00",
    "company": "Razorpay",
@@ -139155,6 +139235,16 @@
    "title": "Product Manager I ",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4762435005"
   },
+  "greenhouse:razorpaysoftwareprivatelimited:4764211005": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Razorpay",
+   "reasons": [
+    "scam-style wording: 'WhatsApp'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Analyst, Financial Operations",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4764211005"
+  },
   "greenhouse:razorpaysoftwareprivatelimited:4764674005": {
    "at": "2026-12-16T05:59:28+00:00",
    "company": "Razorpay",
@@ -139204,6 +139294,26 @@
    "status": "blocked-legitimacy",
    "title": "Associate Manager, Banking Alliances",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765710005"
+  },
+  "greenhouse:razorpaysoftwareprivatelimited:4767128005": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Razorpay",
+   "reasons": [
+    "scam-style wording: 'WhatsApp'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Manager, Cross Border",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767128005"
+  },
+  "greenhouse:razorpaysoftwareprivatelimited:4767143005": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Razorpay",
+   "reasons": [
+    "scam-style wording: 'WhatsApp'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Lead Software Development Engineer",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005"
   },
   "greenhouse:scaleai:4282118005": {
    "at": "2026-09-30T06:59:09+00:00",
@@ -141954,6 +142064,16 @@
    "status": "rejected",
    "title": "Head of Mission Success",
    "url": "https://job-boards.greenhouse.io/scaleai/jobs/4766564005"
+  },
+  "greenhouse:scaleai:4766925005": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Scale AI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Head of Commercial Operations",
+   "url": "https://job-boards.greenhouse.io/scaleai/jobs/4766925005"
   },
   "greenhouse:scaleai:4767068005": {
    "at": "2026-12-27T05:54:48+00:00",
@@ -160843,6 +160963,16 @@
    "title": "Senior Associate / Assistant Manager - Program Ops (Fulfilment & Experience)",
    "url": "https://jobs.lever.co/meesho/35a98774-fbca-4826-93a0-cc2b19bf2354"
   },
+  "lever:meesho:3601cbe1-9945-4b56-bd38-be35dbe68ee2": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Meesho",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Manager- Direct Taxation",
+   "url": "https://jobs.lever.co/meesho/3601cbe1-9945-4b56-bd38-be35dbe68ee2"
+  },
   "lever:meesho:3826c751-3f51-4f36-8c75-d2d65f172214": {
    "at": "2026-10-16T11:31:51+00:00",
    "company": "Meesho",
@@ -161511,6 +161641,16 @@
    "title": "Director - Design",
    "url": "https://jobs.lever.co/meesho/cb7d016b-5071-409e-b8d8-a10e19b2946e"
   },
+  "lever:meesho:cbc9971c-64e0-4a4c-89e1-1734b2565c91": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Meesho",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Manager - HR : CoE",
+   "url": "https://jobs.lever.co/meesho/cbc9971c-64e0-4a4c-89e1-1734b2565c91"
+  },
   "lever:meesho:ccbd7b1c-35e5-4eee-a7cb-5704eed09897": {
    "at": "2026-11-13T11:08:36+00:00",
    "company": "Meesho",
@@ -161520,6 +161660,16 @@
    "status": "rejected",
    "title": "Cluster Head - Security & Investigation",
    "url": "https://jobs.lever.co/meesho/ccbd7b1c-35e5-4eee-a7cb-5704eed09897"
+  },
+  "lever:meesho:d1aa34f0-3db4-4ba0-bf2b-896bc77f2b1d": {
+   "at": "2026-12-28T11:43:40+00:00",
+   "company": "Meesho",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Manager - Business Advisory",
+   "url": "https://jobs.lever.co/meesho/d1aa34f0-3db4-4ba0-bf2b-896bc77f2b1d"
   },
   "lever:meesho:d2f50690-efbf-45c6-8985-1494901725e6": {
    "at": "2026-10-07T13:32:33+00:00",
