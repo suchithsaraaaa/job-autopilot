@@ -31006,6 +31006,16 @@
    "title": "Member of Technical Staff (AI Policy and Strategic Initiatives)",
    "url": "https://jobs.ashbyhq.com/perplexity/7e4a95c3-6322-4300-9455-96c511ab2621"
   },
+  "ashby:perplexity:7e730968-12e8-44b6-a8d6-2b9dbfeff725": {
+   "at": "2026-12-28T22:36:02+00:00",
+   "company": "Perplexity",
+   "reasons": [
+    "title excluded (seniority/other field)"
+   ],
+   "status": "rejected",
+   "title": "Member of Technical Staff (Software Engineer, AI Policy and Strategic Initiatives)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/7e730968-12e8-44b6-a8d6-2b9dbfeff725"
+  },
   "ashby:perplexity:7f3dc848-6e0b-4ad1-85bc-d24a30179b74": {
    "at": "2026-11-17T16:09:11+00:00",
    "company": "Perplexity",
@@ -50619,6 +50629,16 @@
    "status": "rejected",
    "title": "Commercial Counsel, EMEA",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5519911008"
+  },
+  "greenhouse:anthropic:5520359008": {
+   "at": "2026-12-28T22:36:02+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Strategic Sourcing Business Partner, Life Sciences",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5520359008"
   },
   "greenhouse:cloudflare:5390243": {
    "at": "2026-09-29T15:41:25+00:00",
@@ -90192,6 +90212,28 @@
    "title": "Senior Partner Manager - Channels (Security)",
    "url": "https://careers.datadoghq.com/detail/8505709/?gh_jid=8505709"
   },
+  "greenhouse:datadog:8507283": {
+   "at": "2026-12-28T22:36:02+00:00",
+   "company": "Datadog",
+   "reasons": [
+    "link not on a known ATS or company domain: https://careers.datadoghq.com/detail/8507283/?gh_jid=8507283",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Partner Marketing Manager",
+   "url": "https://careers.datadoghq.com/detail/8507283/?gh_jid=8507283"
+  },
+  "greenhouse:datadog:8508391": {
+   "at": "2026-12-28T22:36:02+00:00",
+   "company": "Datadog",
+   "reasons": [
+    "link not on a known ATS or company domain: https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Global Campaign Manager, Field Enablement & Registration Growth - DASH & Summits",
+   "url": "https://careers.datadoghq.com/detail/8508391/?gh_jid=8508391"
+  },
   "greenhouse:datadog:8508709": {
    "at": "2026-12-22T10:23:54+00:00",
    "company": "Datadog",
@@ -120849,6 +120891,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Software Engineer (Enterprise Advanced)",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8358101"
+  },
+  "greenhouse:mongodb:8358109": {
+   "at": "2026-12-28T22:36:02+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8358109",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Software Engineer 3, Enterprise Advanced",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8358109"
   },
   "greenhouse:mongodb:8358879": {
    "at": "2026-11-06T23:14:09+00:00",
@@ -156143,6 +156196,16 @@
    "title": "Account Executive, Enterprise (Grower)",
    "url": "https://stripe.com/jobs/search?gh_jid=8470912"
   },
+  "greenhouse:stripe:8473601": {
+   "at": "2026-12-28T22:36:02+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Deal Strategist",
+   "url": "https://stripe.com/jobs/search?gh_jid=8473601"
+  },
   "greenhouse:stripe:8474043": {
    "at": "2026-12-21T21:07:45+00:00",
    "company": "Stripe",
@@ -156412,6 +156475,16 @@
    "status": "rejected",
    "title": "Staff Program Manager, Security Business Enablement",
    "url": "https://stripe.com/jobs/search?gh_jid=8488861"
+  },
+  "greenhouse:stripe:8495249": {
+   "at": "2026-12-28T22:36:02+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Deal Pricing Strategist",
+   "url": "https://stripe.com/jobs/search?gh_jid=8495249"
   },
   "greenhouse:stripe:8496305": {
    "at": "2026-12-17T19:46:34+00:00",
