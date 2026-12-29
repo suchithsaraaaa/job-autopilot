@@ -59940,6 +59940,16 @@
    "title": "Senior People Team Business Partner",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8511152?gh_jid=8511152"
   },
+  "greenhouse:cloudflare:8518255": {
+   "at": "2026-12-29T07:17:36+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title excluded (seniority/other field)"
+   ],
+   "status": "rejected",
+   "title": "Principal Data Center Design Engineer",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8518255?gh_jid=8518255"
+  },
   "greenhouse:coinbase:6784618": {
    "at": "2026-09-29T15:41:30+00:00",
    "company": "Coinbase",
@@ -90244,6 +90254,17 @@
    "status": "blocked-legitimacy",
    "title": "Senior Enterprise IT Support",
    "url": "https://careers.datadoghq.com/detail/8508709/?gh_jid=8508709"
+  },
+  "greenhouse:datadog:8512461": {
+   "at": "2026-12-29T07:17:36+00:00",
+   "company": "Datadog",
+   "reasons": [
+    "link not on a known ATS or company domain: https://careers.datadoghq.com/detail/8512461/?gh_jid=8512461",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Manager, Commercial Sales",
+   "url": "https://careers.datadoghq.com/detail/8512461/?gh_jid=8512461"
   },
   "greenhouse:discord:8214127002": {
    "at": "2026-09-29T15:41:30+00:00",
@@ -139348,6 +139369,16 @@
    "title": "Associate Manager, Banking Alliances",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4765710005"
   },
+  "greenhouse:razorpaysoftwareprivatelimited:4766159005": {
+   "at": "2026-12-29T07:17:36+00:00",
+   "company": "Razorpay",
+   "reasons": [
+    "scam-style wording: 'WhatsApp'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Business Analyst",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4766159005"
+  },
   "greenhouse:razorpaysoftwareprivatelimited:4767128005": {
    "at": "2026-12-28T11:43:40+00:00",
    "company": "Razorpay",
@@ -139357,6 +139388,16 @@
    "status": "blocked-legitimacy",
    "title": "Manager, Cross Border",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767128005"
+  },
+  "greenhouse:razorpaysoftwareprivatelimited:4767141005": {
+   "at": "2026-12-29T07:17:36+00:00",
+   "company": "Razorpay",
+   "reasons": [
+    "scam-style wording: 'WhatsApp'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Software Development Engineer",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767141005"
   },
   "greenhouse:razorpaysoftwareprivatelimited:4767143005": {
    "at": "2026-12-28T11:43:40+00:00",
@@ -166531,6 +166572,16 @@
    "status": "rejected",
    "title": "Practice Coordinator",
    "url": "https://jobs.lever.co/porter/11a204d7-50f1-4b98-87d9-72f04a532468"
+  },
+  "lever:porter:1312309d-f5f7-4c7a-a292-ee8dd538bd26": {
+   "at": "2026-12-29T07:17:36+00:00",
+   "company": "Porter",
+   "reasons": [
+    "title excluded (seniority/other field)"
+   ],
+   "status": "rejected",
+   "title": "Senior Software Engineer",
+   "url": "https://jobs.lever.co/porter/1312309d-f5f7-4c7a-a292-ee8dd538bd26"
   },
   "lever:porter:13baa183-4cae-4bf5-810c-72b599686f63": {
    "at": "2026-09-30T06:59:07+00:00",
