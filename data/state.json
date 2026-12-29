@@ -29028,6 +29028,16 @@
    "title": "Operating Systems Engineer, Linux Kernel | Consumer Devices",
    "url": "https://jobs.ashbyhq.com/openai/f0529a1d-fb6a-4229-a590-8caff1785bb3"
   },
+  "ashby:openai:f05882b9-9e4c-403a-84ce-3afc0a4c55ca": {
+   "at": "2026-12-29T23:44:41+00:00",
+   "company": "OpenAI",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Deal Operations, AMER",
+   "url": "https://jobs.ashbyhq.com/openai/f05882b9-9e4c-403a-84ce-3afc0a4c55ca"
+  },
   "ashby:openai:f0d51f11-0f35-4e10-b8bb-d24191ba26f3": {
    "at": "2026-09-29T15:41:32+00:00",
    "company": "OpenAI",
@@ -77537,6 +77547,17 @@
    "title": "Sr. Recruiter",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8872760002"
   },
+  "greenhouse:databricks:8872880002": {
+   "at": "2026-12-29T23:44:41+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8872880002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Sr. Strategic Core Account Executive - Telco",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8872880002"
+  },
   "greenhouse:databricks:8873053002": {
    "at": "2026-10-07T13:32:33+00:00",
    "company": "Databricks",
@@ -81111,6 +81132,17 @@
    "status": "blocked-legitimacy",
    "title": "Geo Core Account Executive- Gaming ",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977380002"
+  },
+  "greenhouse:databricks:8977382002": {
+   "at": "2026-12-29T23:44:41+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8977382002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Geo Core Account Executive- Sports Vertical",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8977382002"
   },
   "greenhouse:databricks:8977871002": {
    "at": "2026-12-11T23:40:05+00:00",
@@ -156508,6 +156540,16 @@
    "status": "rejected",
    "title": "Monetization and Contract Success (MACS) Specialist",
    "url": "https://stripe.com/jobs/search?gh_jid=8486680"
+  },
+  "greenhouse:stripe:8486682": {
+   "at": "2026-12-29T23:44:41+00:00",
+   "company": "Stripe",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Program Manager, Strategic Support",
+   "url": "https://stripe.com/jobs/search?gh_jid=8486682"
   },
   "greenhouse:stripe:8486684": {
    "at": "2026-12-16T05:59:28+00:00",
