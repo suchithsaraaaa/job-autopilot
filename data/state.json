@@ -30356,6 +30356,16 @@
    "title": "Member of Technical Staff (Secure Intelligence Institute)",
    "url": "https://jobs.ashbyhq.com/perplexity/32a36cae-ad73-4198-9354-a72b141ff055"
   },
+  "ashby:perplexity:33da1084-9d78-4dd0-bb64-6c9aae3d1836": {
+   "at": "2026-12-29T17:21:13+00:00",
+   "company": "Perplexity",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Engineering Manager (Agent Engine)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/33da1084-9d78-4dd0-bb64-6c9aae3d1836"
+  },
   "ashby:perplexity:35eb74aa-63e6-485a-a1da-061d4004ab50": {
    "at": "2026-11-20T20:28:06+00:00",
    "company": "Perplexity",
@@ -31185,6 +31195,16 @@
    "status": "rejected",
    "title": "Internship - Search Machine Learning Engineer",
    "url": "https://jobs.ashbyhq.com/perplexity/9246cf02-26fd-4ae8-90c5-639c6e85e9e2"
+  },
+  "ashby:perplexity:941866a9-b1aa-4b2d-ba21-91b8e07c68d4": {
+   "at": "2026-12-29T17:21:13+00:00",
+   "company": "Perplexity",
+   "reasons": [
+    "title excluded (seniority/other field)"
+   ],
+   "status": "rejected",
+   "title": "Member of Technical Staff (AI Software Engineer, Agent Engine)",
+   "url": "https://jobs.ashbyhq.com/Perplexity/941866a9-b1aa-4b2d-ba21-91b8e07c68d4"
   },
   "ashby:perplexity:94ccf41e-d3e1-41aa-9569-c3bcbffc4184": {
    "at": "2026-09-29T15:41:34+00:00",
@@ -90200,6 +90220,17 @@
    "title": "Staff Software Engineer - Infrastructure Experiences",
    "url": "https://careers.datadoghq.com/detail/8501791/?gh_jid=8501791"
   },
+  "greenhouse:datadog:8501893": {
+   "at": "2026-12-29T17:21:13+00:00",
+   "company": "Datadog",
+   "reasons": [
+    "link not on a known ATS or company domain: https://careers.datadoghq.com/detail/8501893/?gh_jid=8501893",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Deal Desk Analyst",
+   "url": "https://careers.datadoghq.com/detail/8501893/?gh_jid=8501893"
+  },
   "greenhouse:datadog:8505699": {
    "at": "2026-12-21T10:46:05+00:00",
    "company": "Datadog",
@@ -112282,6 +112313,16 @@
    "title": "Enterprise Account Executive",
    "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4765734005"
   },
+  "greenhouse:gleanwork:4766480005": {
+   "at": "2026-12-29T17:21:13+00:00",
+   "company": "Glean",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Commercial Account Executive",
+   "url": "https://job-boards.greenhouse.io/gleanwork/jobs/4766480005"
+  },
   "greenhouse:gleanwork:4766971005": {
    "at": "2026-12-24T10:33:29+00:00",
    "company": "Glean",
@@ -133401,6 +133442,17 @@
    "title": "Staff Software Engineer, Security Engineering",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8505874"
   },
+  "greenhouse:okta:8506507": {
+   "at": "2026-12-29T17:21:13+00:00",
+   "company": "Okta",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.okta.com/company/careers/job-listing/?gh_jid=8506507",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Strategic Account Executive Auth0",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8506507"
+  },
   "greenhouse:okta:8508640": {
    "at": "2026-12-22T19:24:33+00:00",
    "company": "Okta",
@@ -139408,6 +139460,16 @@
    "status": "blocked-legitimacy",
    "title": "Lead Software Development Engineer",
    "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767143005"
+  },
+  "greenhouse:razorpaysoftwareprivatelimited:4767351005": {
+   "at": "2026-12-29T17:21:13+00:00",
+   "company": "Razorpay",
+   "reasons": [
+    "scam-style wording: 'WhatsApp'"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Product Manager II - Rize  ",
+   "url": "https://job-boards.greenhouse.io/razorpaysoftwareprivatelimited/jobs/4767351005"
   },
   "greenhouse:scaleai:4282118005": {
    "at": "2026-09-30T06:59:09+00:00",
