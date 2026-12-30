@@ -36222,6 +36222,16 @@
    "title": "Developer Relation Engineer (US, SF Bay Area)",
    "url": "https://jobs.ashbyhq.com/signoz/6d8e4b0d-f1d1-439c-882f-7a26cc547abf"
   },
+  "ashby:signoz:6e46d85a-1dab-4f7d-be30-337b3efb4bbc": {
+   "at": "2026-12-30T23:42:08+00:00",
+   "company": "SigNoz",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Technical Account Executive (US based)",
+   "url": "https://jobs.ashbyhq.com/SigNoz/6e46d85a-1dab-4f7d-be30-337b3efb4bbc"
+  },
   "ashby:signoz:787b09cc-c86c-4173-869c-57ca1d5cb7f1": {
    "at": "2026-09-30T06:59:07+00:00",
    "company": "SigNoz",
@@ -123854,6 +123864,17 @@
    "title": "Manager, Workplace",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8500341"
   },
+  "greenhouse:mongodb:8500477": {
+   "at": "2026-12-30T23:42:08+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8500477",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Principal Technologist",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8500477"
+  },
   "greenhouse:mongodb:8500534": {
    "at": "2026-12-21T10:46:05+00:00",
    "company": "MongoDB",
@@ -133558,6 +133579,17 @@
    "status": "blocked-legitimacy",
    "title": "Staff Technical Program Manager",
    "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8508640"
+  },
+  "greenhouse:okta:8510216": {
+   "at": "2026-12-30T23:42:08+00:00",
+   "company": "Okta",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.okta.com/company/careers/job-listing/?gh_jid=8510216",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Vice President of Canada Sales",
+   "url": "https://www.okta.com/company/careers/job-listing/?gh_jid=8510216"
   },
   "greenhouse:okta:8511390": {
    "at": "2026-12-23T19:05:38+00:00",
