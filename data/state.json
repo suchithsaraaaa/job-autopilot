@@ -35356,6 +35356,16 @@
    "title": "SDE3 - AI & Application Security ",
    "url": "https://jobs.ashbyhq.com/sarvam/327d0c5d-b58f-4ed3-8df7-555b7ee39a91"
   },
+  "ashby:sarvam:3311324f-d48a-44f1-9993-d26d837d43f8": {
+   "at": "2026-12-30T17:05:46+00:00",
+   "company": "Sarvam AI",
+   "reasons": [
+    "asks for 5+ years"
+   ],
+   "status": "rejected",
+   "title": "Software Development Engineer 3, Enterprise Platform",
+   "url": "https://jobs.ashbyhq.com/sarvam/3311324f-d48a-44f1-9993-d26d837d43f8"
+  },
   "ashby:sarvam:3652221b-d408-486b-9ad1-ab073aaf1071": {
    "at": "2026-09-29T15:41:21+00:00",
    "company": "Sarvam AI",
@@ -59829,6 +59839,16 @@
    "status": "rejected",
    "title": "Customer Engineer, Majors",
    "url": "https://boards.greenhouse.io/cloudflare/jobs/8497989?gh_jid=8497989"
+  },
+  "greenhouse:cloudflare:8498766": {
+   "at": "2026-12-30T17:05:46+00:00",
+   "company": "Cloudflare",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Senior Startups Account Executive",
+   "url": "https://boards.greenhouse.io/cloudflare/jobs/8498766?gh_jid=8498766"
   },
   "greenhouse:cloudflare:8498826": {
    "at": "2026-12-23T01:27:38+00:00",
@@ -100611,6 +100631,17 @@
    "title": "Mid Market Account Executive",
    "url": "https://jobs.elastic.co/jobs?gh_jid=8472881&gh_jid=8472881"
   },
+  "greenhouse:elastic:8473390": {
+   "at": "2026-12-30T17:05:46+00:00",
+   "company": "Elastic",
+   "reasons": [
+    "link not on a known ATS or company domain: https://jobs.elastic.co/jobs?gh_jid=8473390&gh_jid=8473390",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Enterprise Account Executive - Digital Native",
+   "url": "https://jobs.elastic.co/jobs?gh_jid=8473390&gh_jid=8473390"
+  },
   "greenhouse:elastic:8473392": {
    "at": "2026-12-11T23:40:05+00:00",
    "company": "Elastic",
@@ -112576,6 +112607,16 @@
    "title": "Senior Associate - Internal Audit",
    "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5080412101"
   },
+  "greenhouse:groww:5090354101": {
+   "at": "2026-12-30T17:05:46+00:00",
+   "company": "Groww",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Legal Consultant",
+   "url": "https://job-boards.eu.greenhouse.io/groww/jobs/5090354101"
+  },
   "greenhouse:inmobi:6328749": {
    "at": "2026-09-30T06:59:07+00:00",
    "company": "InMobi",
@@ -123889,6 +123930,17 @@
    "status": "blocked-legitimacy",
    "title": "Associate Technical Services Engineer, Cloud",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8511249"
+  },
+  "greenhouse:mongodb:8511886": {
+   "at": "2026-12-30T17:05:46+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8511886",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Enterprise Account Executive, Ventures",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8511886"
   },
   "greenhouse:observeai:5107653008": {
    "at": "2026-09-30T06:59:07+00:00",
