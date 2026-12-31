@@ -123919,6 +123919,17 @@
    "title": "Executive Recruiter",
    "url": "https://www.mongodb.com/careers/job/?gh_jid=8501248"
   },
+  "greenhouse:mongodb:8506530": {
+   "at": "2026-12-31T17:17:42+00:00",
+   "company": "MongoDB",
+   "reasons": [
+    "link not on a known ATS or company domain: https://www.mongodb.com/careers/job/?gh_jid=8506530",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Senior Manager, Strategic Intelligence",
+   "url": "https://www.mongodb.com/careers/job/?gh_jid=8506530"
+  },
   "greenhouse:mongodb:8507403": {
    "at": "2026-12-24T10:33:29+00:00",
    "company": "MongoDB",
