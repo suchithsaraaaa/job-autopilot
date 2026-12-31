@@ -29916,6 +29916,16 @@
    "title": "Head of Channel Partnerships, Resellers & SIs",
    "url": "https://jobs.ashbyhq.com/Perplexity/0205dea3-f7dd-4f16-81a0-34538b8390c8"
   },
+  "ashby:perplexity:02f2a323-29f1-4b87-a27f-50f809e61f89": {
+   "at": "2026-12-31T23:41:03+00:00",
+   "company": "Perplexity",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Commercial Account Manager",
+   "url": "https://jobs.ashbyhq.com/Perplexity/02f2a323-29f1-4b87-a27f-50f809e61f89"
+  },
   "ashby:perplexity:03f8f956-1cb3-4945-81d1-73b7ff048d4e": {
    "at": "2026-09-29T15:41:34+00:00",
    "company": "Perplexity",
@@ -30305,6 +30315,16 @@
    "status": "rejected",
    "title": "IT Engineer",
    "url": "https://jobs.ashbyhq.com/perplexity/2d510148-8cce-4b67-be25-5784106bbff4"
+  },
+  "ashby:perplexity:2d9bdfe6-7dba-4888-a3ce-21b00b5b82de": {
+   "at": "2026-12-31T23:41:03+00:00",
+   "company": "Perplexity",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Enterprise Account Manager",
+   "url": "https://jobs.ashbyhq.com/Perplexity/2d9bdfe6-7dba-4888-a3ce-21b00b5b82de"
   },
   "ashby:perplexity:2df92d4a-48eb-422f-af9c-4a963fd6135c": {
    "at": "2026-09-29T15:41:34+00:00",
@@ -30905,6 +30925,16 @@
    "status": "rejected",
    "title": "Member of Data Staff (Analytics Engineer)",
    "url": "https://jobs.ashbyhq.com/perplexity/71abd198-5a69-4837-aa59-df8eeb9e02eb"
+  },
+  "ashby:perplexity:72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539": {
+   "at": "2026-12-31T23:41:03+00:00",
+   "company": "Perplexity",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Regional Sales Director, Enterprise Expansion",
+   "url": "https://jobs.ashbyhq.com/Perplexity/72c3d982-2a58-4ef0-8d1b-d9cbcb7f6539"
   },
   "ashby:perplexity:72fffe1a-8425-451a-a630-8671eb2a4a3a": {
    "at": "2026-12-18T00:42:38+00:00",
@@ -50319,6 +50349,16 @@
    "status": "rejected",
    "title": "Site Lead, Data Center Security Operations",
    "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514023008"
+  },
+  "greenhouse:anthropic:5514304008": {
+   "at": "2026-12-31T23:41:03+00:00",
+   "company": "Anthropic",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "SOX Lead, Technical Accounting",
+   "url": "https://job-boards.greenhouse.io/anthropic/jobs/5514304008"
   },
   "greenhouse:anthropic:5514347008": {
    "at": "2026-12-19T05:22:48+00:00",
@@ -81338,6 +81378,17 @@
    "status": "blocked-legitimacy",
    "title": "Director, Field Engineering \u2013 CustomerLake (AMER)",
    "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980004002"
+  },
+  "greenhouse:databricks:8980038002": {
+   "at": "2026-12-31T23:41:03+00:00",
+   "company": "Databricks",
+   "reasons": [
+    "link not on a known ATS or company domain: https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002",
+    "apply link not on a known ATS or company domain"
+   ],
+   "status": "blocked-legitimacy",
+   "title": "Revenue Operations Manager",
+   "url": "https://databricks.com/company/careers/open-positions/job?gh_jid=8980038002"
   },
   "greenhouse:databricks:8980040002": {
    "at": "2026-12-17T00:14:54+00:00",
@@ -166753,6 +166804,16 @@
    "status": "rejected",
    "title": "Office Manager",
    "url": "https://jobs.lever.co/pocketfm/cf93e3a7-a293-4e93-b363-48e6eae114a9"
+  },
+  "lever:pocketfm:e7b90adc-cbd0-4713-b475-c7f7b78f68ee": {
+   "at": "2026-12-31T23:41:03+00:00",
+   "company": "Pocket FM",
+   "reasons": [
+    "title not in target roles"
+   ],
+   "status": "rejected",
+   "title": "Promo Writer",
+   "url": "https://jobs.lever.co/pocketfm/e7b90adc-cbd0-4713-b475-c7f7b78f68ee"
   },
   "lever:pocketfm:eda3b790-849b-4804-a3c8-db5d9a583551": {
    "at": "2026-10-21T21:47:27+00:00",
